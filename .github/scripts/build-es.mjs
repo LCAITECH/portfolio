@@ -27,6 +27,7 @@ const ALT = {
   'LCA-GPT model picker: NVIDIA, Google, OpenAI and Anthropic tabs, free and paid Gemini models, RPM and RPD rate-limit counters': 'Selector de modelos de LCA-GPT: pestañas de NVIDIA, Google, OpenAI y Anthropic, modelos Gemini gratis y pagos, contadores de límites RPM y RPD',
   'LCA-GPT Arena: the same prompt answered by three models side by side, with first-token time, tokens and cost for each': 'LCA-GPT Arena: el mismo prompt respondido por tres modelos lado a lado, con tiempo al primer token, tokens y costo de cada uno',
   'Scan to open the demo bot': 'Escanea para abrir el bot demo',
+  'Rent adjustments demo: leases to attend, pending increases and the official indices of the day': 'Demo de ajustes de alquiler: contratos para atender, aumentos pendientes e índices oficiales del día',
 };
 
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
