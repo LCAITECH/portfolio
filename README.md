@@ -4,7 +4,7 @@ Personal portfolio of Leandro Buchter (LCA ITECH): crypto data platforms, Telegr
 
 **Live site:** https://portfolio.lcaitech.com
 
-Projects featured: [ATH Intelligence](https://athintelligence.pro), the [rent adjustments demo](https://demo-alquileres.lcaitech.com) and [Model Compass](https://github.com/LCAITECH/model-compass), all under LCA ITECH.
+Projects featured: [ATH Intelligence](https://athintelligence.pro), the [rent adjustments demo](https://demo-alquileres.lcaitech.com), LCA Leads (internal CRM; screenshots with fictitious data, privacy policy at `/privacidad.html`) and [Model Compass](https://github.com/LCAITECH/model-compass), all under LCA ITECH.
 
 Static site (HTML, CSS and vanilla JS, no build step), hosted on GitHub Pages with a custom domain.
 

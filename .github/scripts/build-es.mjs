@@ -28,6 +28,9 @@ const ALT = {
   'LCA-GPT Arena: the same prompt answered by three models side by side, with first-token time, tokens and cost for each': 'LCA-GPT Arena: el mismo prompt respondido por tres modelos lado a lado, con tiempo al primer token, tokens y costo de cada uno',
   'Scan to open the demo bot': 'Escanea para abrir el bot demo',
   'Rent adjustments demo: leases to attend, pending increases and the official indices of the day': 'Demo de ajustes de alquiler: contratos para atender, aumentos pendientes e índices oficiales del día',
+  'LCA Leads Today view: AI suggestions for leads who replied, with Apply and Dismiss buttons': 'Vista Hoy de LCA Leads: sugerencias de la IA para leads que respondieron, con los botones Aplicar y Descartar',
+  'LCA Leads kanban: leads waiting for a reply and leads in conversation, with follow-up, last message and AI chips': 'Kanban de LCA Leads: leads que esperan respuesta y leads en conversación, con seguimiento, último mensaje y sugerencias de la IA',
+  'LCA Leads flow view: Gmail, WhatsApp and the page feed the CRM, which triggers the AI and the Telegram bot': 'Vista de flujo de LCA Leads: Gmail, WhatsApp y la página alimentan el CRM, que activa la IA y el bot de Telegram',
 };
 
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
