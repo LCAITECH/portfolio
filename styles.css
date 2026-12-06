@@ -586,6 +586,9 @@ html.deck #live .section__head{margin-bottom:18px}
 .lightbox__bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;font-size:.85rem;color:var(--mut)}
 .lightbox__close{flex:none;border:1px solid var(--line2);background:transparent;color:var(--txt);border-radius:8px;padding:4px 10px;cursor:pointer;font:inherit}
 @media (max-width:640px){.gallery{grid-template-columns:1fr 1.35fr}.gallery__link img{height:100px}}
+.gallery--even{grid-template-columns:1fr 1fr}
+.gallery--even .gallery__link img{height:180px}
+@media (max-width:640px){.gallery--even{grid-template-columns:1fr}.gallery--even .gallery__link img{height:auto;aspect-ratio:16/10}}
 
 /* Plantillas gratuitas de Grok Bot (#templates). Links en GROK_TEMPLATES (script.js). */
 .tpl h3{font-size:1.12rem;margin-bottom:8px}
