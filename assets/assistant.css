@@ -5,9 +5,9 @@
 
 /* Botón flotante */
 .asst-fab{display:inline-flex;align-items:center;gap:10px;height:52px;padding:0 20px 0 16px;border:0;border-radius:999px;cursor:pointer;
-  background:var(--grad,linear-gradient(135deg,#22d3ee,#a78bfa));color:#05070b;font:600 .95rem/1 var(--sans,system-ui);
+  background:var(--grad,#22d3ee);color:#05070b;font:600 .95rem/1 var(--sans,system-ui);
   box-shadow:0 14px 34px -10px rgba(34,211,238,.55),0 0 0 1px rgba(255,255,255,.06) inset;transition:transform .2s,box-shadow .2s}
-.asst-fab:hover{transform:translateY(-2px);box-shadow:0 18px 42px -12px rgba(167,139,250,.65)}
+.asst-fab:hover{transform:translateY(-2px);box-shadow:0 18px 42px -12px rgba(34,211,238,.65)}
 .asst-fab:focus-visible,.asst button:focus-visible,.asst textarea:focus-visible,.asst a:focus-visible{outline:2px solid var(--acc,#22d3ee);outline-offset:3px}
 .asst-fab svg{width:22px;height:22px;flex:none}
 .asst-fab__dot{width:8px;height:8px;border-radius:50%;background:#05070b;opacity:.55;box-shadow:0 0 0 0 rgba(5,7,11,.5);animation:asstPulse 2.4s infinite}
@@ -38,7 +38,7 @@
 .asst-msg li{margin:2px 0}
 .asst-msg a{color:var(--acc,#22d3ee);text-decoration:underline;text-underline-offset:2px}
 .asst-msg--bot{align-self:flex-start;background:rgba(148,163,184,.08);border:1px solid var(--line,rgba(148,163,184,.14));border-bottom-left-radius:6px}
-.asst-msg--user{align-self:flex-end;background:linear-gradient(135deg,rgba(34,211,238,.22),rgba(167,139,250,.22));border:1px solid rgba(34,211,238,.28);border-bottom-right-radius:6px;white-space:pre-wrap}
+.asst-msg--user{align-self:flex-end;background:rgba(34,211,238,.22);border:1px solid rgba(34,211,238,.28);border-bottom-right-radius:6px;white-space:pre-wrap}
 .asst-msg--note{align-self:stretch;max-width:100%;background:rgba(251,191,36,.08);border:1px solid rgba(251,191,36,.28);font-size:.86rem}
 .asst-contacts{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
 .asst-contacts a{display:inline-flex;align-items:center;padding:5px 10px;border-radius:999px;border:1px solid var(--line2,rgba(148,163,184,.24));color:var(--txt,#e6edf6)!important;text-decoration:none!important;font-size:.8rem;background:rgba(7,10,16,.5)}
@@ -58,7 +58,7 @@
   background:rgba(15,22,33,.85);color:var(--txt,#e6edf6);font:400 .93rem/1.4 var(--sans,system-ui)}
 .asst-input::placeholder{color:var(--dim,#64748b)}
 .asst-input:focus{border-color:var(--acc,#22d3ee);outline:none;box-shadow:0 0 0 3px rgba(34,211,238,.15)}
-.asst-send{width:42px;height:42px;flex:none;display:grid;place-items:center;border:0;border-radius:12px;cursor:pointer;background:var(--grad,linear-gradient(135deg,#22d3ee,#a78bfa));color:#05070b}
+.asst-send{width:42px;height:42px;flex:none;display:grid;place-items:center;border:0;border-radius:12px;cursor:pointer;background:var(--grad,#22d3ee);color:#05070b}
 .asst-send:disabled{opacity:.45;cursor:not-allowed}
 .asst-send svg{width:18px;height:18px}
 .asst-foot{display:flex;justify-content:space-between;gap:8px;padding:0 14px 10px;background:rgba(7,10,16,.5);font-size:.7rem;color:var(--dim,#64748b)}

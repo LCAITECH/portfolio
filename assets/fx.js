@@ -66,7 +66,7 @@
   if (!ctx) return;
 
   var LOW = (navigator.hardwareConcurrency || 8) <= 4;
-  var COL = [[34, 211, 238], [167, 139, 250], [52, 211, 153]];
+  var COL = [[34, 211, 238], [103, 232, 249], [52, 211, 153]];
   var LABELS = [['exchanges', 'on-chain', 'APIs'], ['pipeline', 'LLM agent', 'RAG', 'SQL'], ['Telegram', 'REST API', 'dashboard', 'alerts']];
   // foco por sección: 0 fuentes, 1 IA, 2 salidas, -1 vista general (hero)
   var FOCUS = { about: 0, journey: 0, stack: 0, certs: 0, services: 1, community: 1, projects: 2, contact: 2 };
