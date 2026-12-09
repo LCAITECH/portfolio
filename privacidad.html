@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Política de privacidad · LCA Leads · LCA ITECH</title>
-  <meta name="description" content="Política de privacidad de LCA Leads, la herramienta interna de seguimiento comercial de LCA ITECH, y de su acceso a Gmail.">
+  <meta name="description" content="Política de privacidad de LCA Leads, la herramienta interna de seguimiento comercial de LCA ITECH, y de su acceso a Gmail y a WhatsApp.">
   <meta name="robots" content="noindex, follow">
   <meta name="theme-color" content="#070a10">
   <link rel="canonical" href="https://portfolio.lcaitech.com/privacidad.html">
@@ -41,7 +41,7 @@
 
   <main class="container legal">
     <h1>Política de privacidad de LCA Leads</h1>
-    <p class="legal__date">Última actualización: 8 de diciembre de 2026</p>
+    <p class="legal__date">Última actualización: 9 de diciembre de 2026</p>
 
     <p><strong>LCA Leads</strong> es una herramienta interna de <strong>LCA ITECH</strong> (Leandro Buchter, Buenos Aires, Argentina) para hacer el seguimiento de los negocios a los que LCA ITECH les ofrece sus servicios. La usa solamente LCA ITECH: no es un servicio abierto al público ni para otras empresas.</p>
 
@@ -52,6 +52,15 @@
       <li>No manda ningún mail por su cuenta, y no borra ni modifica mails.</li>
       <li>Los mails que no son de un negocio en seguimiento se descartan en el momento, sin guardar su remitente ni su texto. La única excepción: si un mail que sale de la cuenta presenta a LCA ITECH a una dirección todavía no registrada, se guardan el destinatario, el asunto y un resumen para preguntarle al titular si la agrega (hasta 7 días, o hasta que responda). Si responde que no, se conserva solamente la dirección, para no volver a preguntar. Para armar ese resumen, el texto del mail (sin direcciones ni teléfonos) se envía a la API de Anthropic.</li>
       <li>No usa los contactos, el calendario ni ningún otro dato de Google.</li>
+    </ul>
+
+    <h2>Qué usa de WhatsApp</h2>
+    <p>LCA Leads también lee, desde un dispositivo vinculado de <strong>solo lectura</strong> a la cuenta de WhatsApp de LCA ITECH (el titular lo vincula y puede desvincularlo desde su celular), los mensajes que esa cuenta intercambia con los negocios en seguimiento, a los que reconoce por su teléfono: fecha y texto. Lo usa para anotar qué mensajes se mandaron y quién contestó.</p>
+    <ul>
+      <li>No manda mensajes de WhatsApp, no marca nada como leído y no cambia el estado «en línea»: los mensajes los manda el titular, desde su celular o WhatsApp Web.</li>
+      <li>Los chats que no son de un negocio en seguimiento (personales, grupos, estados) se descartan en el momento, dentro del contenedor del servidor, sin guardar ni el número ni el texto. Lo que escriben otras personas que no son un negocio en seguimiento nunca sale de ahí.</li>
+      <li>La única excepción: si un mensaje que sale de la cuenta presenta a LCA ITECH a un número todavía no registrado, se guardan el número y el comienzo del mensaje para preguntarle al titular si lo agrega (hasta 7 días, o hasta que responda). Si responde que no, se conservan solamente las últimas 8 cifras del número, para no volver a preguntar. Para armar la ficha propuesta, el texto del mensaje (sin direcciones ni teléfonos) se envía a la API de Anthropic.</li>
+      <li>Nada se agrega a la lista de negocios sin que el titular lo confirme.</li>
     </ul>
 
     <h2>Dónde se guardan y con quién se comparten</h2>
@@ -69,14 +78,14 @@
     <p>Mientras dure el seguimiento comercial de cada negocio. Si un negocio pide que se borren sus datos, se borran.</p>
 
     <h2>Cómo quitar el acceso</h2>
-    <p>El titular de la cuenta puede quitarle el acceso a LCA Leads en cualquier momento desde <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a>. Desde ese momento LCA Leads deja de leer y de mandar mails.</p>
+    <p>El titular de la cuenta puede quitarle el acceso a LCA Leads en cualquier momento desde <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a>. Desde ese momento LCA Leads deja de leer y de mandar mails. El acceso a WhatsApp se quita desde el celular, en Ajustes › Dispositivos vinculados, cerrando la sesión de ese dispositivo: desde ese momento deja de leer.</p>
 
     <h2>Contacto</h2>
     <p>Para consultas sobre esta política o para pedir que se borren datos: <a href="mailto:itech.lca@gmail.com">itech.lca@gmail.com</a>.</p>
 
     <section class="legal__en" lang="en">
       <h2>In English (summary)</h2>
-      <p>LCA Leads is an internal tool of LCA ITECH (Leandro Buchter, Buenos Aires, Argentina), used only by LCA ITECH to follow up with the businesses it contacts. With Gmail <strong>read access</strong> (<code>gmail.readonly</code>) granted by the owner of the LCA ITECH account, it reads the sender, recipients, subject, date and text of the emails exchanged with those businesses, to log sent emails, replies and bounces. With <strong>send access</strong> (<code>gmail.send</code>), it sends replies to those businesses only when the account owner reviews the text and confirms that specific email. It never sends email on its own and never deletes or modifies email, and emails that are not from a tracked business are discarded immediately, with one exception: when an outgoing email introduces LCA ITECH to an address that is not yet tracked, its recipient, subject and a summary are kept (up to 7 days or until answered) to ask the owner whether to add it (if the answer is no, only the address is kept, so as not to ask again); the email text, without addresses or phone numbers, is sent to the Anthropic API to build that summary. Data is stored on LCA ITECH's own server on a private network. To suggest how to classify a reply or draft an answer, the reply text, business details (without emails or phone numbers) and the owner's instruction are sent to the Anthropic API, which does not train on API data. Alerts go to LCA ITECH's own Telegram account. Nothing is sold, used for advertising or shared with other third parties. LCA Leads' use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements. Access can be revoked at any time at <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a>. Contact: <a href="mailto:itech.lca@gmail.com">itech.lca@gmail.com</a>.</p>
+      <p>LCA Leads is an internal tool of LCA ITECH (Leandro Buchter, Buenos Aires, Argentina), used only by LCA ITECH to follow up with the businesses it contacts. With Gmail <strong>read access</strong> (<code>gmail.readonly</code>) granted by the owner of the LCA ITECH account, it reads the sender, recipients, subject, date and text of the emails exchanged with those businesses, to log sent emails, replies and bounces. With <strong>send access</strong> (<code>gmail.send</code>), it sends replies to those businesses only when the account owner reviews the text and confirms that specific email. It never sends email on its own and never deletes or modifies email, and emails that are not from a tracked business are discarded immediately, with one exception: when an outgoing email introduces LCA ITECH to an address that is not yet tracked, its recipient, subject and a summary are kept (up to 7 days or until answered) to ask the owner whether to add it (if the answer is no, only the address is kept, so as not to ask again); the email text, without addresses or phone numbers, is sent to the Anthropic API to build that summary. It also reads, through a read-only linked device on LCA ITECH's WhatsApp account (which the owner links and can unlink from the phone), the date and text of the messages exchanged with tracked businesses, to log sent messages and replies; it never sends WhatsApp messages, marks anything as read or changes the online status. WhatsApp chats that are not with a tracked business (personal chats, groups, statuses) are discarded immediately, without keeping the number or the text, and never leave the server's container, with one exception: when an outgoing WhatsApp message introduces LCA ITECH to a number that is not yet tracked, the number and the start of the message are kept (up to 7 days or until answered) to ask the owner whether to add it (if the answer is no, only the last 8 digits of the number are kept); the message text, without addresses or phone numbers, is sent to the Anthropic API to build the proposed record. Nothing is added without the owner's confirmation. Data is stored on LCA ITECH's own server on a private network. To suggest how to classify a reply or draft an answer, the reply text, business details (without emails or phone numbers) and the owner's instruction are sent to the Anthropic API, which does not train on API data. Alerts go to LCA ITECH's own Telegram account. Nothing is sold, used for advertising or shared with other third parties. LCA Leads' use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements. Google access can be revoked at any time at <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a>, and WhatsApp access from the phone under Linked devices. Contact: <a href="mailto:itech.lca@gmail.com">itech.lca@gmail.com</a>.</p>
     </section>
   </main>
 </body>
