@@ -33,7 +33,7 @@ html[data-lang="en"] [lang="es"],html[data-lang="es"] [lang="en"]{display:none!i
 .nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:rgba(7,10,16,.72);border-bottom:1px solid var(--line)}
 .nav__inner{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
 .brand{display:flex;align-items:center;gap:10px;font-weight:600;letter-spacing:.04em}
-.brand b{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.brand b{color:var(--acc)}
 .nav__links{display:flex;align-items:center;gap:26px;font-size:.93rem;color:var(--mut)}
 .nav__links a:hover{color:var(--txt)}
 .nav__cta{color:var(--txt)!important;border:1px solid var(--line2);padding:7px 14px;border-radius:999px}
@@ -71,7 +71,7 @@ html[data-lang="en"] .lang__opt[data-opt="en"],html[data-lang="es"] .lang__opt[d
 @keyframes pulse{70%{box-shadow:0 0 0 10px rgba(52,211,153,0)}100%{box-shadow:0 0 0 0 rgba(52,211,153,0)}}
 h1{font-size:clamp(2.3rem,5.2vw,3.9rem);line-height:1.05;letter-spacing:-.03em;margin:22px 0 14px}
 .hero__tags{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font:600 clamp(1rem,1.8vw,1.2rem) var(--mono)}
-.hero__tags span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero__tags span{color:var(--acc)}
 .hero__tags i{font-style:normal;color:var(--dim)}
 .lead{font-size:clamp(1.03rem,1.4vw,1.15rem);color:var(--mut);margin:20px 0 30px;max-width:58ch}
 .hero__ctas{display:flex;flex-wrap:wrap;gap:12px}
@@ -129,7 +129,7 @@ h2{font-size:clamp(1.7rem,3.4vw,2.5rem);line-height:1.15;letter-spacing:-.02em}
 .project>p{color:var(--mut);font-size:.95rem}
 .project--main{margin-bottom:18px;padding:32px;border-color:rgba(167,139,250,.3);background:
   radial-gradient(600px 240px at 100% 0,rgba(167,139,250,.12),transparent 70%),linear-gradient(180deg,var(--card2),var(--card))}
-.project--main h3{font-size:1.6rem;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.project--main h3{font-size:1.6rem;color:var(--acc)}
 .project__foot{margin-top:18px;font-size:.88rem!important;color:var(--dim)!important}
 .metrics{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:22px}
 .metrics li{background:rgba(7,10,16,.55);border:1px solid var(--line);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:4px}
