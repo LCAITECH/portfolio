@@ -632,8 +632,6 @@ html.deck #live .section__head{margin-bottom:18px}
 .arm__cat.is-on{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc)}
 .arm__cat input,.arm__chip input,.arm__brain input{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}
 .arm__cat:has(input:focus-visible),.arm__chip:has(input:focus-visible),.arm__brain:has(input:focus-visible){outline:2px solid var(--acc);outline-offset:3px}
-.arm__cico{font-size:2rem;line-height:1;width:56px;height:56px;display:grid;place-items:center;border-radius:14px;background:rgba(34,211,238,.08);border:1px solid rgba(34,211,238,.25);margin-bottom:6px;transition:transform .4s cubic-bezier(.3,1.6,.5,1)}
-.arm__cat:hover .arm__cico,.arm__cat.is-on .arm__cico{transform:scale(1.1) rotate(-4deg)}
 .arm__cname{font-weight:700;font-size:1.05rem;color:var(--txt)}
 .arm__cdesc{font-size:.86rem;color:var(--mut)}
 .arm__cpk{margin-top:auto;font:600 .72rem var(--mono);color:var(--dim)}
@@ -822,14 +820,14 @@ html.deck #builder .section__head{margin-bottom:14px}
 @media (max-width:520px){
   .arm{padding:14px 12px 12px}
   .arm__nav{gap:8px}.arm__nav .btn--sm{padding:9px 12px}
-  .arm__cats{gap:10px}.arm__cat{min-height:0;padding:14px}.arm__cico{width:44px;height:44px;font-size:1.5rem}
+  .arm__cats{gap:10px}.arm__cat{min-height:0;padding:14px}
   .bld__mod{padding:12px;gap:10px}
   .bld__ico{width:34px;height:34px}
   .phone__chat{height:330px}.scr__body{height:340px}
   .bld__price{font-size:1.35rem}
 }
 @media (prefers-reduced-motion:reduce){
-  .bld__mod,.bld__sw,.bld__sw::after,.bld__ico,.msg,.scard,.arm__cat,.arm__cico,.arm__bar i,.arm__chip,.arm__brain{transition:none}
+  .bld__mod,.bld__sw,.bld__sw::after,.bld__ico,.msg,.scard,.arm__cat,.arm__bar i,.arm__chip,.arm__brain{transition:none}
   .arm__cat,.arm__step.is-in,.arm__step.is-back,.scard__row,.scard__tile,.scard__prog i,.arm__row,.bld__price.is-bump,.msg--spam.is-deleting,.dots i,.cf select.is-prefilled{animation:none}
 }
 

@@ -257,7 +257,6 @@
         window.setTimeout(function () { go(1); }, reduce ? 0 : 320);
       });
       lab.appendChild(inp);
-      lab.appendChild(el('span', 'arm__cico', c.ico)).setAttribute('aria-hidden', 'true');
       lab.appendChild(el('span', 'arm__cname', tx(c.n)));
       lab.appendChild(el('span', 'arm__cdesc', tx(c.d)));
       lab.appendChild(el('span', 'arm__cpk', c.pk));
@@ -716,7 +715,7 @@
       if (go != null) { var e = el('button', 'arm__edit', t.edit); e.type = 'button'; e.addEventListener('click', function () { go_(go); }); r.appendChild(e); }
       left.appendChild(r);
     }
-    row(t.cat, c.ico + ' ' + tx(c.n), '', 0);
+    row(t.cat, tx(c.n), '', 0);
     q.lines.forEach(function (ln, i) { row(i ? '' : t.mods, ln.m.tag + (ln.m.tag !== '+' ? ' · ' : ' ') + tx(ln.m.n) + ' — ' + ln.txt, ln.q ? 'is-quote' : '', i ? null : 1); });
     row(t.plat, plats().map(function (p) { var n = PLATS.filter(function (x) { return x.id === p; })[0].n; return n + ' (' + tagIncl(platIncl(p)) + ')'; }).join(' · '), '', 2);
     var b = BRAINS.filter(function (x) { return x.id === brain(); })[0];
