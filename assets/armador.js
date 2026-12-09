@@ -17,21 +17,21 @@
 
   // ---------- Datos ----------
   var CATS = [
-    { id: 'community', ico: '💬', skin: 'phone', pk: 'S1–S3 · P1 · P3',
+    { id: 'community', skin: 'phone', pk: 'S1–S3 · P1 · P3',
       n: { en: 'Bot for your community', es: 'Bot para tu comunidad' },
       d: { en: 'Telegram or Discord: FAQ, price alerts, moderation, onboarding and VIP access.', es: 'Telegram o Discord: preguntas frecuentes, alertas, moderación, onboarding y accesos VIP.' },
       head: { en: 'LCA Demo Community', es: 'LCA Demo Community' }, sub: { en: 'group · bot online', es: 'grupo · bot online' },
       plat: ['telegram'], brain: 'fixed' },
-    { id: 'business', ico: '⚙️', skin: 'screen', pk: 'P0 · P6',
+    { id: 'business', skin: 'screen', pk: 'P0 · P6',
       n: { en: 'Automate your business', es: 'Automatizar tu negocio' },
       d: { en: 'Emails and forms sorted by AI, Google Sheets, reports and alerts, without manual work.', es: 'Correos y formularios clasificados con IA, Google Sheets, reportes y avisos, sin trabajo manual.' },
       head: { en: 'Your business panel', es: 'Panel de tu negocio' }, plat: ['telegram'], brain: 'basic' },
-    { id: 'assistant', ico: '🧠', skin: 'phone', pk: 'P4 · P7',
+    { id: 'assistant', skin: 'phone', pk: 'P4 · P7',
       n: { en: 'AI assistant', es: 'Asistente con IA' },
       d: { en: 'Answers from your documents, remembers context and works on several channels.', es: 'Responde desde tus documentos, recuerda el contexto y funciona en varios canales.' },
       head: { en: 'AI Assistant', es: 'Asistente IA' }, sub: { en: 'bot · online', es: 'bot · online' },
       plat: ['telegram', 'discord'], brain: 'basic' },
-    { id: 'dashboard', ico: '📈', skin: 'screen', pk: 'P2 · S2 · P8',
+    { id: 'dashboard', skin: 'screen', pk: 'P2 · S2 · P8',
       n: { en: 'Crypto dashboard', es: 'Dashboard cripto' },
       d: { en: 'Market data, wallets you follow and alerts to Telegram, on your own web dashboard.', es: 'Datos de mercado, wallets que sigues y alertas a Telegram, en tu propio dashboard web.' },
       head: { en: 'Crypto dashboard', es: 'Dashboard cripto' }, plat: ['web', 'telegram'], brain: 'fixed' }
@@ -41,85 +41,85 @@
   // how = cómo funciona (2–3 líneas, se ve en el tooltip ⓘ). t: 'incl' = incluido en el paquete `inc` (si no está prendido: a cotizar).
   var MODS = {
     community: [
-      { id: 's1', tag: 'S1', ico: '?', t: 's', pr: [100, 150], days: D(3, 5), n: { en: 'FAQ bot', es: 'Preguntas frecuentes' }, d: { en: 'Answers how to buy, links, rules', es: 'Responde cómo comprar, links, reglas' },
+      { id: 's1', tag: 'S1', t: 's', pr: [100, 150], days: D(3, 5), n: { en: 'FAQ bot', es: 'Preguntas frecuentes' }, d: { en: 'Answers how to buy, links, rules', es: 'Responde cómo comprar, links, reglas' },
         how: { en: 'Answers your community\u2019s frequent questions (how to buy, links, rules, guides) in the group or by DM, with your own texts and commands. You edit the answers; nothing is improvised.', es: 'Responde las preguntas frecuentes de tu comunidad (cómo comprar, links, reglas, guías) en el grupo o por privado, con tus textos y comandos. Las respuestas las defines tú: no improvisa.' } },
-      { id: 's2', tag: 'S2', ico: '₿', t: 's', cov: 'p1', pr: [100, 150], days: D(2, 4), n: { en: 'Price alerts', es: 'Alertas de precio' }, d: { en: 'Crypto alerts at your levels', es: 'Alertas cripto en tus niveles' },
+      { id: 's2', tag: 'S2', t: 's', cov: 'p1', pr: [100, 150], days: D(2, 4), n: { en: 'Price alerts', es: 'Alertas de precio' }, d: { en: 'Crypto alerts at your levels', es: 'Alertas cripto en tus niveles' },
         how: { en: 'Posts an alert in your Telegram group or channel when an asset crosses the levels you choose, with the data source in every message.', es: 'Publica una alerta en tu grupo o canal de Telegram cuando un activo cruza los niveles que elijas, con la fuente del dato en cada mensaje.' } },
-      { id: 's3', tag: 'S3', ico: '⛨', t: 's', pr: [120, 180], days: D(4, 6), n: { en: 'Moderation', es: 'Moderación' }, d: { en: 'Deletes spam and seed-phrase scams', es: 'Borra spam y estafas de seed phrase' },
+      { id: 's3', tag: 'S3', t: 's', pr: [120, 180], days: D(4, 6), n: { en: 'Moderation', es: 'Moderación' }, d: { en: 'Deletes spam and seed-phrase scams', es: 'Borra spam y estafas de seed phrase' },
         how: { en: 'Welcomes new members, deletes spam and messages asking for seed phrases or private keys, and warns or mutes whoever sends them. Works on Discord or Telegram.', es: 'Da la bienvenida a los nuevos, borra spam y mensajes que piden seed phrases o claves privadas, y advierte o silencia al que los manda. Para Discord o Telegram.' } },
-      { id: 'p1', tag: 'P1', ico: '📣', t: 'p', from: 600, days: D(7, 14), cf: 'P1 Community Alert Bot', n: { en: 'Community Alert Bot', es: 'Community Alert Bot' }, d: { en: 'Alerts, ATH, Fear & Greed, daily summary', es: 'Alertas, ATH, Fear & Greed, resumen diario' },
+      { id: 'p1', tag: 'P1', t: 'p', from: 600, days: D(7, 14), cf: 'P1 Community Alert Bot', n: { en: 'Community Alert Bot', es: 'Community Alert Bot' }, d: { en: 'Alerts, ATH, Fear & Greed, daily summary', es: 'Alertas, ATH, Fear & Greed, resumen diario' },
         how: { en: 'A full Telegram bot for your community: price alerts, distance to ATH, token unlocks, Fear & Greed, whale moves and a daily summary. The demo bot is a sample of it.', es: 'Un bot de Telegram completo para tu comunidad: alertas de precio, distancia al ATH, token unlocks, Fear & Greed, movimientos de ballenas y resumen diario. El bot demo es un ejemplo.' } },
-      { id: 'onb', tag: 'P3', ico: '➜', t: 'p', from: 1200, days: D(14, 21), cf: 'P3 Onboarding & Referral', n: { en: 'Onboarding & referrals', es: 'Onboarding y referidos' }, d: { en: 'Welcome flow, referral links, UID checks', es: 'Bienvenida, links de referido, verificación de UID' },
+      { id: 'onb', tag: 'P3', t: 'p', from: 1200, days: D(14, 21), cf: 'P3 Onboarding & Referral', n: { en: 'Onboarding & referrals', es: 'Onboarding y referidos' }, d: { en: 'Welcome flow, referral links, UID checks', es: 'Bienvenida, links de referido, verificación de UID' },
         how: { en: 'Telegram onboarding, referral links, UID verification (when the exchange API allows it), VIP access and conversion tracking.', es: 'Onboarding en Telegram, links de referido, verificación de UID (cuando la API del exchange lo permite), acceso VIP y tracking de conversión.' } },
-      { id: 'pay', tag: '+', ico: '★', t: 'q', n: { en: 'Payments & VIP access', es: 'Pagos y accesos VIP' }, d: { en: 'Access to private channels after payment', es: 'Acceso a canales privados después del pago' },
+      { id: 'pay', tag: '+', t: 'q', n: { en: 'Payments & VIP access', es: 'Pagos y accesos VIP' }, d: { en: 'Access to private channels after payment', es: 'Acceso a canales privados después del pago' },
         how: { en: 'Grants access to private channels once a payment is confirmed. Depends on the payment method you use, so it is quoted in writing.', es: 'Habilita el acceso a canales privados cuando se confirma un pago. Depende del medio de pago que uses, por eso se cotiza por escrito.' } }
     ],
     business: [
-      { id: 'gmail', tag: 'Gmail', ico: '✉', t: 'auto', n: { en: 'Gmail: emails sorted by AI', es: 'Gmail: correos clasificados con IA' }, d: { en: 'Each email tagged and routed', es: 'Cada correo etiquetado y derivado' },
+      { id: 'gmail', tag: 'Gmail', t: 'auto', n: { en: 'Gmail: emails sorted by AI', es: 'Gmail: correos clasificados con IA' }, d: { en: 'Each email tagged and routed', es: 'Cada correo etiquetado y derivado' },
         how: { en: 'Reads incoming emails, classifies them with AI (sales, support, invoices…) and routes or answers them with your templates.', es: 'Lee los correos que entran, los clasifica con IA (ventas, soporte, facturas…) y los deriva o responde con tus plantillas.' } },
-      { id: 'forms', tag: '+', ico: '☑', t: 'auto', n: { en: 'Forms to your sheet or CRM', es: 'Formularios a tu hoja de cálculo o CRM' }, d: { en: 'Every form, classified and saved', es: 'Cada formulario, clasificado y guardado' },
+      { id: 'forms', tag: '+', t: 'auto', n: { en: 'Forms to your sheet or CRM', es: 'Formularios a tu hoja de cálculo o CRM' }, d: { en: 'Every form, classified and saved', es: 'Cada formulario, clasificado y guardado' },
         how: { en: 'Each form your clients send is classified with AI and saved in your sheet or CRM, without copying by hand.', es: 'Cada formulario que mandan tus clientes se clasifica con IA y se guarda en tu hoja de cálculo o CRM, sin copiar a mano.' } },
-      { id: 'sheets', tag: 'Sheets', ico: '▦', t: 'auto', n: { en: 'Google Sheets automation', es: 'Automatización de Google Sheets' }, d: { en: 'Forms and orders into your sheet', es: 'Formularios y pedidos a tu hoja de cálculo' },
+      { id: 'sheets', tag: 'Sheets', t: 'auto', n: { en: 'Google Sheets automation', es: 'Automatización de Google Sheets' }, d: { en: 'Forms and orders into your sheet', es: 'Formularios y pedidos a tu hoja de cálculo' },
         how: { en: 'Orders, emails and forms land as rows in your Google Sheet, with status and date, ready to filter.', es: 'Pedidos, correos y formularios llegan como filas en tu Google Sheets, con estado y fecha, listos para filtrar.' } },
-      { id: 'reports', tag: '+', ico: '▤', t: 'auto', n: { en: 'Automatic reports', es: 'Reportes automáticos' }, d: { en: 'Weekly summary by email', es: 'Resumen semanal por correo' },
+      { id: 'reports', tag: '+', t: 'auto', n: { en: 'Automatic reports', es: 'Reportes automáticos' }, d: { en: 'Weekly summary by email', es: 'Resumen semanal por correo' },
         how: { en: 'Builds a weekly summary from your data and emails it on the day and time you choose.', es: 'Arma un resumen semanal con tus datos y te lo envía por correo el día y la hora que elijas.' } },
-      { id: 'notify', tag: '+', ico: '🔔', t: 'auto', n: { en: 'Alerts by Telegram or email', es: 'Avisos por Telegram o correo' }, d: { en: 'When something needs attention', es: 'Cuando algo necesita atención' },
+      { id: 'notify', tag: '+', t: 'auto', n: { en: 'Alerts by Telegram or email', es: 'Avisos por Telegram o correo' }, d: { en: 'When something needs attention', es: 'Cuando algo necesita atención' },
         how: { en: 'Sends you an alert on Telegram or by email when something needs attention: an urgent email, a big order, a late task.', es: 'Te avisa por Telegram o por correo cuando algo necesita atención: un correo urgente, un pedido grande, una tarea atrasada.' } }
     ],
     assistant: [
-      { id: 'kb', tag: 'P4', ico: '📄', t: 'p', from: 1500, days: D(14, 28), cf: 'P4 AI Support Agent', n: { en: 'Knowledge base', es: 'Base de conocimiento' }, d: { en: 'Answers from your docs, with sources', es: 'Responde desde tus docs, con fuente' },
+      { id: 'kb', tag: 'P4', t: 'p', from: 1500, days: D(14, 28), cf: 'P4 AI Support Agent', n: { en: 'Knowledge base', es: 'Base de conocimiento' }, d: { en: 'Answers from your docs, with sources', es: 'Responde desde tus docs, con fuente' },
         how: { en: 'AI agent for Telegram/Discord that answers from your own documentation and shows where each answer comes from.', es: 'Agente de IA para Telegram/Discord que responde desde tu propia documentación y muestra de dónde sale cada respuesta.' } },
-      { id: 'langs', tag: '+', ico: '🌐', t: 'incl', inc: 'kb', n: { en: 'ES / EN / PT', es: 'ES / EN / PT' }, d: { en: 'Answers in your user\u2019s language', es: 'Responde en el idioma de cada usuario' },
+      { id: 'langs', tag: '+', t: 'incl', inc: 'kb', n: { en: 'ES / EN / PT', es: 'ES / EN / PT' }, d: { en: 'Answers in your user\u2019s language', es: 'Responde en el idioma de cada usuario' },
         how: { en: 'Detects the language of each question and answers in Spanish, English or Portuguese from the same docs.', es: 'Detecta el idioma de cada pregunta y responde en español, inglés o portugués desde los mismos documentos.' } },
-      { id: 'guard', tag: '+', ico: '🛡', t: 'incl', inc: 'kb', n: { en: 'Anti-scam protections', es: 'Protecciones anti-scam' }, d: { en: 'Never asks for keys or funds', es: 'Nunca pide claves ni fondos' },
+      { id: 'guard', tag: '+', t: 'incl', inc: 'kb', n: { en: 'Anti-scam protections', es: 'Protecciones anti-scam' }, d: { en: 'Never asks for keys or funds', es: 'Nunca pide claves ni fondos' },
         how: { en: 'Refuses to ask for or accept seed phrases, keys or payments, and warns the user when a message looks like a scam.', es: 'Nunca pide ni acepta seed phrases, claves o pagos, y avisa al usuario cuando un mensaje parece una estafa.' } },
-      { id: 'handoff', tag: '+', ico: '🙋', t: 'incl', inc: 'kb', n: { en: 'Handoff to a human', es: 'Derivación a un humano' }, d: { en: 'Passes hard cases to your team', es: 'Pasa los casos difíciles a tu equipo' },
+      { id: 'handoff', tag: '+', t: 'incl', inc: 'kb', n: { en: 'Handoff to a human', es: 'Derivación a un humano' }, d: { en: 'Passes hard cases to your team', es: 'Pasa los casos difíciles a tu equipo' },
         how: { en: 'When it doesn\u2019t know or the user asks for a person, it hands the conversation to your team with the context.', es: 'Cuando no sabe o el usuario pide una persona, pasa la conversación a tu equipo con el contexto.' } },
-      { id: 'mem', tag: '+', ico: '◎', t: 'q', n: { en: 'Memory', es: 'Memoria' }, d: { en: 'Remembers each user\u2019s context', es: 'Recuerda el contexto de cada usuario' },
+      { id: 'mem', tag: '+', t: 'q', n: { en: 'Memory', es: 'Memoria' }, d: { en: 'Remembers each user\u2019s context', es: 'Recuerda el contexto de cada usuario' },
         how: { en: 'Keeps the context of each user between conversations so they don\u2019t have to repeat themselves.', es: 'Guarda el contexto de cada usuario entre conversaciones para que no tenga que repetir todo.' } },
-      { id: 'multi', tag: '+', ico: '⇄', t: 'q', n: { en: 'Multi-channel', es: 'Multicanal' }, d: { en: 'Same assistant on several channels', es: 'El mismo asistente en varios canales' },
+      { id: 'multi', tag: '+', t: 'q', n: { en: 'Multi-channel', es: 'Multicanal' }, d: { en: 'Same assistant on several channels', es: 'El mismo asistente en varios canales' },
         how: { en: 'The same assistant and knowledge on Telegram, Discord and your website.', es: 'El mismo asistente y la misma base en Telegram, Discord y tu web.' } },
-      { id: 'inner', tag: 'P7', ico: '⚖', t: 'p', from: 2000, days: D(14, 28), cf: 'P7 AI assistant & model strategy', n: { en: 'Internal assistant + model routing', es: 'Asistente interno + ruteo de modelos' }, d: { en: 'Cheapest model that does the job', es: 'El modelo más barato que lo resuelve' },
+      { id: 'inner', tag: 'P7', t: 'p', from: 2000, days: D(14, 28), cf: 'P7 AI assistant & model strategy', n: { en: 'Internal assistant + model routing', es: 'Asistente interno + ruteo de modelos' }, d: { en: 'Cheapest model that does the job', es: 'El modelo más barato que lo resuelve' },
         how: { en: 'Internal assistant built on LCA Web UI that routes each request to the cheapest model that solves it (Gemini, Claude or OpenAI) and answers from your documents. The API keys are yours.', es: 'Asistente interno basado en LCA Web UI que manda cada consulta al modelo más barato que la resuelva (Gemini, Claude u OpenAI) y responde desde tus documentos. Las claves de API son tuyas.' } },
-      { id: 'models', tag: '+', ico: '🧭', t: 'incl', inc: 'inner', n: { en: 'Model selection (Model Compass)', es: 'Elección de modelos (Model Compass)' }, d: { en: 'Right model for your case and budget', es: 'El modelo justo para tu caso y presupuesto' },
+      { id: 'models', tag: '+', t: 'incl', inc: 'inner', n: { en: 'Model selection (Model Compass)', es: 'Elección de modelos (Model Compass)' }, d: { en: 'Right model for your case and budget', es: 'El modelo justo para tu caso y presupuesto' },
         how: { en: 'I choose the right models for your use case with Model Compass, my open-source decision engine.', es: 'Elijo los modelos adecuados para tu caso con Model Compass, mi motor de decisión open source.' } }
     ],
     dashboard: [
-      { id: 'prices', tag: 'P2', ico: '▲', t: 'p', from: 2500, days: D(21, 35), cf: 'P2 Market Data API + Dashboard', n: { en: 'Market data API + dashboard', es: 'API de datos de mercado + dashboard' }, d: { en: 'Prices and history from your sources', es: 'Precios e historial de tus fuentes' },
+      { id: 'prices', tag: 'P2', t: 'p', from: 2500, days: D(21, 35), cf: 'P2 Market Data API + Dashboard', n: { en: 'Market data API + dashboard', es: 'API de datos de mercado + dashboard' }, d: { en: 'Prices and history from your sources', es: 'Precios e historial de tus fuentes' },
         how: { en: 'Custom market data pipeline, database, REST API and web dashboard, built for your data sources.', es: 'Pipeline de datos de mercado a medida, base de datos, API REST y dashboard web, construido para tus fuentes de datos.' } },
-      { id: 'api', tag: '+', ico: '⌁', t: 'incl', inc: 'prices', n: { en: 'Your own REST API', es: 'Tu propia API REST' }, d: { en: 'Your data, ready for other apps', es: 'Tus datos, listos para otras apps' },
+      { id: 'api', tag: '+', t: 'incl', inc: 'prices', n: { en: 'Your own REST API', es: 'Tu propia API REST' }, d: { en: 'Your data, ready for other apps', es: 'Tus datos, listos para otras apps' },
         how: { en: 'The same data from the dashboard, exposed in your own REST API so your bots and apps can use it.', es: 'Los mismos datos del dashboard, en tu propia API REST para que los usen tus bots y apps.' } },
-      { id: 'wallets', tag: '+', ico: '◈', t: 'q', n: { en: 'Wallet tracking', es: 'Seguimiento de wallets' }, d: { en: 'Wallets you follow, with movements', es: 'Wallets que sigues, con movimientos' },
+      { id: 'wallets', tag: '+', t: 'q', n: { en: 'Wallet tracking', es: 'Seguimiento de wallets' }, d: { en: 'Wallets you follow, with movements', es: 'Wallets que sigues, con movimientos' },
         how: { en: 'Watches the wallets you choose and shows their movements. Depends on the chains and data sources, so it is quoted in writing.', es: 'Vigila las wallets que elijas y muestra sus movimientos. Depende de las redes y fuentes de datos, por eso se cotiza por escrito.' } },
-      { id: 'alerts', tag: 'S2', ico: '🔔', t: 's', pr: [100, 150], days: D(2, 4), n: { en: 'Alerts to Telegram', es: 'Alertas a Telegram' }, d: { en: 'Price alerts at your levels', es: 'Alertas de precio en tus niveles' },
+      { id: 'alerts', tag: 'S2', t: 's', pr: [100, 150], days: D(2, 4), n: { en: 'Alerts to Telegram', es: 'Alertas a Telegram' }, d: { en: 'Price alerts at your levels', es: 'Alertas de precio en tus niveles' },
         how: { en: 'Posts an alert in your Telegram group or channel when an asset crosses the levels you choose, with the data source in every message.', es: 'Publica una alerta en tu grupo o canal de Telegram cuando un activo cruza los niveles que elijas, con la fuente del dato en cada mensaje.' } },
-      { id: 'signals', tag: 'P8', ico: '∿', t: 'q', dev: true, cf: 'P8 interest (in development)', n: { en: 'AI trading signals', es: 'Señales de trading con IA' }, d: { en: 'In development · paper trading', es: 'En desarrollo · paper trading' },
+      { id: 'signals', tag: 'P8', t: 'q', dev: true, cf: 'P8 interest (in development)', n: { en: 'AI trading signals', es: 'Señales de trading con IA' }, d: { en: 'In development · paper trading', es: 'En desarrollo · paper trading' },
         how: { en: 'Rule-based signals backtested on your assets, with AI as a second filter before each alert. In development (paper trading), no price yet. Not financial advice.', es: 'Señales basadas en reglas y backtesteadas sobre tus activos, con IA como segundo filtro antes de cada alerta. En desarrollo (paper trading), sin precio todavía. No es asesoramiento financiero.' } }
     ]
   };
   // Casos reales: SOLO cosas que existen y se ven en este sitio o funcionan hoy.
   var CASES = {
     community: [
-      { ico: '🤖', href: 'https://t.me/lcaitech_demo_bot?start=comunidad', n: { en: 'Telegram demo bot', es: 'Bot demo de Telegram' }, s: { en: '@lcaitech_demo_bot · try it now', es: '@lcaitech_demo_bot · pruébalo ahora' } },
-      { ico: '📡', href: '#live', n: { en: 'Live demo', es: 'Demo en vivo' }, s: { en: 'Real prices and Fear & Greed on this site', es: 'Precios reales y Fear & Greed en este sitio' } },
-      { ico: '👥', href: '#projects', n: { en: 'LCA Trading', es: 'LCA Trading' }, s: { en: 'My own community since 2022, where I test bots and referrals', es: 'Mi comunidad desde 2022, donde pruebo bots y referidos' } }
+      { href: 'https://t.me/lcaitech_demo_bot?start=comunidad', n: { en: 'Telegram demo bot', es: 'Bot demo de Telegram' }, s: { en: '@lcaitech_demo_bot · try it now', es: '@lcaitech_demo_bot · pruébalo ahora' } },
+      { href: '#live', n: { en: 'Live demo', es: 'Demo en vivo' }, s: { en: 'Real prices and Fear & Greed on this site', es: 'Precios reales y Fear & Greed en este sitio' } },
+      { href: '#projects', n: { en: 'LCA Trading', es: 'LCA Trading' }, s: { en: 'My own community since 2022, where I test bots and referrals', es: 'Mi comunidad desde 2022, donde pruebo bots y referidos' } }
     ],
     business: [
-      { ico: '✉', href: '#contact', n: { en: 'This site\u2019s contact form', es: 'El formulario de este sitio' }, s: { en: 'Each request reaches me by email automatically', es: 'Cada pedido me llega por correo automáticamente' } },
-      { ico: '🧩', href: '#templates', n: { en: 'Grok Bot templates', es: 'Plantillas para Grok Bot' }, s: { en: 'Bots I use every day, free to copy', es: 'Bots que uso todos los días, gratis' } },
-      { ico: '🎬', href: '#clients', n: { en: 'Ingeniería Gabriel Gomez SRL', es: 'Ingeniería Gabriel Gomez SRL' }, s: { en: 'Real client · video production', es: 'Cliente real · producción de video' } }
+      { href: '#contact', n: { en: 'This site\u2019s contact form', es: 'El formulario de este sitio' }, s: { en: 'Each request reaches me by email automatically', es: 'Cada pedido me llega por correo automáticamente' } },
+      { href: '#templates', n: { en: 'Grok Bot templates', es: 'Plantillas para Grok Bot' }, s: { en: 'Bots I use every day, free to copy', es: 'Bots que uso todos los días, gratis' } },
+      { href: '#clients', n: { en: 'Ingeniería Gabriel Gomez SRL', es: 'Ingeniería Gabriel Gomez SRL' }, s: { en: 'Real client · video production', es: 'Cliente real · producción de video' } }
     ],
     assistant: [
-      { ico: '💬', act: 'assistant', n: { en: 'This site\u2019s virtual assistant', es: 'El asistente virtual de este sitio' }, s: { en: 'Answers from my knowledge base · open it', es: 'Responde desde mi base de conocimiento · ábrelo' } },
-      { ico: '⚡', href: '#projects', n: { en: 'LCA-GPT', es: 'LCA-GPT' }, s: { en: 'Internal multi-provider AI chat with auto-routing (under evaluation)', es: 'Chat de IA interno multi-proveedor con auto-routing (en evaluación)' } },
-      { ico: '🧭', href: 'https://github.com/LCAITECH/model-compass', n: { en: 'Model Compass', es: 'Model Compass' }, s: { en: 'Open-source model decision engine', es: 'Motor de decisión de modelos open source' } },
-      { ico: '🧩', href: '#templates', n: { en: 'Grok Bot templates', es: 'Plantillas para Grok Bot' }, s: { en: 'Bots I use every day, free to copy', es: 'Bots que uso todos los días, gratis' } }
+      { act: 'assistant', n: { en: 'This site\u2019s virtual assistant', es: 'El asistente virtual de este sitio' }, s: { en: 'Answers from my knowledge base · open it', es: 'Responde desde mi base de conocimiento · ábrelo' } },
+      { href: '#projects', n: { en: 'LCA-GPT', es: 'LCA-GPT' }, s: { en: 'Internal multi-provider AI chat with auto-routing (under evaluation)', es: 'Chat de IA interno multi-proveedor con auto-routing (en evaluación)' } },
+      { href: 'https://github.com/LCAITECH/model-compass', n: { en: 'Model Compass', es: 'Model Compass' }, s: { en: 'Open-source model decision engine', es: 'Motor de decisión de modelos open source' } },
+      { href: '#templates', n: { en: 'Grok Bot templates', es: 'Plantillas para Grok Bot' }, s: { en: 'Bots I use every day, free to copy', es: 'Bots que uso todos los días, gratis' } }
     ],
     dashboard: [
-      { ico: '📈', href: 'https://athintelligence.pro', n: { en: 'ATH Intelligence', es: 'ATH Intelligence' }, s: { en: 'My crypto recovery data platform', es: 'Mi plataforma de datos de recuperación cripto' } },
-      { ico: '⌁', href: 'https://athintelligence.pro/developers', n: { en: 'ATH Intelligence API docs', es: 'Docs de la API de ATH Intelligence' }, s: { en: 'A REST API like the one in P2', es: 'Una API REST como la del P2' } },
-      { ico: '📡', href: '#live', n: { en: 'Live demo', es: 'Demo en vivo' }, s: { en: 'Real prices and Fear & Greed on this site', es: 'Precios reales y Fear & Greed en este sitio' } },
-      { ico: '🤖', href: 'https://t.me/lcaitech_demo_bot', n: { en: 'Telegram demo bot', es: 'Bot demo de Telegram' }, s: { en: '/precio, /ath and /feargreed with real data', es: '/precio, /ath y /feargreed con datos reales' } }
+      { href: 'https://athintelligence.pro', n: { en: 'ATH Intelligence', es: 'ATH Intelligence' }, s: { en: 'My crypto recovery data platform', es: 'Mi plataforma de datos de recuperación cripto' } },
+      { href: 'https://athintelligence.pro/developers', n: { en: 'ATH Intelligence API docs', es: 'Docs de la API de ATH Intelligence' }, s: { en: 'A REST API like the one in P2', es: 'Una API REST como la del P2' } },
+      { href: '#live', n: { en: 'Live demo', es: 'Demo en vivo' }, s: { en: 'Real prices and Fear & Greed on this site', es: 'Precios reales y Fear & Greed en este sitio' } },
+      { href: 'https://t.me/lcaitech_demo_bot', n: { en: 'Telegram demo bot', es: 'Bot demo de Telegram' }, s: { en: '/precio, /ath and /feargreed with real data', es: '/precio, /ath y /feargreed con datos reales' } }
     ]
   };
   var PLATS = [
@@ -382,7 +382,7 @@
     }
     deal.appendChild(el('span', 'arm__deal-v' + (/^✓/.test(dealText(q)) ? ' is-ok' : ''), dealText(q)));
     var tot = el('span', 'arm__deal-t', totalText(q)); deal.appendChild(tot);
-    if (covNote && S.cat === 'community') deal.appendChild(el('span', 'arm__deal-note', 'ℹ️ ' + covNote));
+    if (covNote && S.cat === 'community') deal.appendChild(el('span', 'arm__deal-note', covNote));
   }
 
   // ---------- Casos reales por categoría ----------
@@ -400,7 +400,6 @@
         a = el('a', 'arm__case'); a.href = k.href;
         if (/^https?:/.test(k.href)) { a.target = '_blank'; a.rel = 'noopener'; }
       }
-      a.appendChild(el('span', 'arm__case-ico', k.ico)).setAttribute('aria-hidden', 'true');
       var t = el('span', 'arm__case-t'); t.appendChild(el('b', null, tx(k.n) + (/^https?:/.test(k.href || '') ? ' ↗' : ''))); t.appendChild(el('small', null, tx(k.s)));
       a.appendChild(t); row.appendChild(a);
     });
@@ -424,7 +423,6 @@
       lab.addEventListener('dragstart', function (e) { try { e.dataTransfer.setData('text/plain', m.id); e.dataTransfer.effectAllowed = 'copy'; } catch (x) {} lab.classList.add('is-drag'); });
       lab.addEventListener('dragend', function () { lab.classList.remove('is-drag'); });
       lab.appendChild(inp);
-      lab.appendChild(el('span', 'bld__ico', m.ico)).setAttribute('aria-hidden', 'true');
       var info = el('span', 'bld__info');
       info.appendChild(el('span', 'bld__name', modName(m)));
       info.appendChild(el('span', 'bld__desc', tx(m.d)));
@@ -527,7 +525,7 @@
     var bot = st.who === 'bot';
     var li = el('li', 'msg' + (bot ? ' msg--bot' : ' ' + (st.c || 'msg--u1')) + (st.alert ? ' msg--alert' : '') + (st.warn ? ' msg--warn' : '') + (st.spam ? ' msg--spam' : ''));
     li.setAttribute('data-mod', id);
-    li.appendChild(el('span', 'msg__ava', bot ? '🤖' : st.who.charAt(0))).setAttribute('aria-hidden', 'true');
+    li.appendChild(el('span', 'msg__ava', bot ? 'AI' : st.who.charAt(0))).setAttribute('aria-hidden', 'true');
     var b = el('div', 'msg__b');
     b.appendChild(el('b', 'msg__who', bot ? T[L()].bot : st.who));
     b.appendChild(el('p', null, st.text));
@@ -539,13 +537,13 @@
   function sys(st, id) { var li = el('li', 'msg msg--deleted'); li.setAttribute('data-mod', id); li.appendChild(el('p', null, st.sys)); return li; }
   function typingRow(id) {
     var li = el('li', 'msg msg--bot msg--typing'); li.setAttribute('data-mod', id); li.setAttribute('aria-label', T[L()].typing);
-    li.innerHTML = '<span class="msg__ava" aria-hidden="true">🤖</span><div class="msg__b"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span></div>';
+    li.innerHTML = '<span class="msg__ava" aria-hidden="true">AI</span><div class="msg__b"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span></div>';
     return li;
   }
   function card(st, id) {
     var li = el('li', 'scard' + (st.k ? ' ' + st.k : ''));
     li.setAttribute('data-mod', id);
-    var h = el('p', 'scard__h'); h.appendChild(el('span', 'scard__ico', st.ico)).setAttribute('aria-hidden', 'true'); h.appendChild(el('b', null, st.h)); li.appendChild(h);
+    var h = el('p', 'scard__h'); h.appendChild(el('b', null, st.h)); li.appendChild(h);
     var body = el('div', 'scard__rows');
     (st.rows || []).forEach(function (r, i) { var row = el('p', 'scard__row', r); row.style.setProperty('--d', (i * 0.35 + 0.2) + 's'); body.appendChild(row); });
     if (st.tiles) { var g = el('div', 'scard__tiles'); st.tiles.forEach(function (tl, i) { var x = el('span', 'scard__tile'); x.style.setProperty('--d', (i * 0.2 + 0.2) + 's'); x.appendChild(el('b', null, tl[0])); x.appendChild(el('span', null, tl[1])); g.appendChild(x); }); body.appendChild(g); }
@@ -559,60 +557,60 @@
     switch (id) {
       case 's1': return [
         { who: 'Ana', c: 'msg--u1', text: es ? '¿cómo compro?' : 'how do I buy?' }, { typing: 700 },
-        { who: 'bot', text: es ? '¡Hola Ana! 👋 Para comprar: 1) crea tu cuenta en el exchange, 2) verifica tu identidad, 3) sigue la guía fijada con /guia. Nadie del equipo te va a pedir tu seed phrase.' : 'Hi Ana! 👋 To buy: 1) create your exchange account, 2) verify your identity, 3) follow the pinned guide with /guide. Nobody on the team will ever ask for your seed phrase.' }];
+        { who: 'bot', text: es ? '¡Hola Ana! Para comprar: 1) crea tu cuenta en el exchange, 2) verifica tu identidad, 3) sigue la guía fijada con /guia. Nadie del equipo te va a pedir tu seed phrase.' : 'Hi Ana! To buy: 1) create your exchange account, 2) verify your identity, 3) follow the pinned guide with /guide. Nobody on the team will ever ask for your seed phrase.' }];
       case 's2': return [{ typing: 500 },
-        { who: 'bot', alert: true, text: es ? '🔔 Alerta BTC: cruzó el nivel que configuraste' + (px ? ' · ahora ' + px + ' (dato en vivo)' : '') + '. Fuente: CoinGecko.' : '🔔 BTC alert: price crossed the level you set' + (px ? ' · now ' + px + ' (live data)' : '') + '. Source: CoinGecko.' }];
+        { who: 'bot', alert: true, text: es ? 'Alerta BTC: cruzó el nivel que configuraste' + (px ? ' · ahora ' + px + ' (dato en vivo)' : '') + '. Fuente: CoinGecko.' : 'BTC alert: price crossed the level you set' + (px ? ' · now ' + px + ' (live data)' : '') + '. Source: CoinGecko.' }];
       case 's3': return [
-        { who: es ? 'Soporte_Oficial' : 'Official_Support', c: 'msg--u2', spam: true, text: es ? '¡Hola! Soy del soporte 🛠 Envíame tu seed phrase por privado para verificar tu wallet 🔑' : 'Hi! I am from support 🛠 DM me your seed phrase to verify your wallet 🔑' },
+        { who: es ? 'Soporte_Oficial' : 'Official_Support', c: 'msg--u2', spam: true, text: es ? '¡Hola! Soy del soporte Envíame tu seed phrase por privado para verificar tu wallet ' : 'Hi! I am from support DM me your seed phrase to verify your wallet ' },
         { wait: 1100 }, { del: true }, { typing: 500 },
-        { who: 'bot', warn: true, text: es ? '⚠️ Borré un mensaje que pedía una seed phrase y silencié al usuario. Nunca la compartas con nadie.' : '⚠️ I deleted a message asking for a seed phrase and muted the user. Never share it with anyone.' }];
+        { who: 'bot', warn: true, text: es ? 'Borré un mensaje que pedía una seed phrase y silencié al usuario. Nunca la compartas con nadie.' : 'I deleted a message asking for a seed phrase and muted the user. Never share it with anyone.' }];
       case 'onb': return [
-        { sys: es ? '👋 Leo se unió al grupo' : '👋 Leo joined the group' }, { typing: 600 },
-        { who: 'bot', text: es ? '¡Bienvenido Leo! Elige cómo empezar:' : 'Welcome Leo! Choose how to start:', btns: es ? ['📘 Guía', '🔗 Mi link de referido', '✅ Verificar UID'] : ['📘 Guide', '🔗 My referral link', '✅ Verify UID'] }];
+        { sys: es ? 'Leo se unió al grupo' : 'Leo joined the group' }, { typing: 600 },
+        { who: 'bot', text: es ? '¡Bienvenido Leo! Elige cómo empezar:' : 'Welcome Leo! Choose how to start:', btns: es ? ['Guía', 'Mi link de referido', 'Verificar UID'] : ['Guide', 'My referral link', 'Verify UID'] }];
       case 'p1': return [{ typing: 600 },
-        { who: 'bot', alert: true, text: es ? '📰 Resumen del día · BTC ' + (px || 'en vivo') + ' · distancia al ATH, Fear & Greed, unlocks y ballenas. Fuentes: CoinGecko, alternative.me.' : '📰 Daily summary · BTC ' + (px || 'live') + ' · distance to ATH, Fear & Greed, unlocks and whales. Sources: CoinGecko, alternative.me.' }];
+        { who: 'bot', alert: true, text: es ? 'Resumen del día · BTC ' + (px || 'en vivo') + ' · distancia al ATH, Fear & Greed, unlocks y ballenas. Fuentes: CoinGecko, alternative.me.' : 'Daily summary · BTC ' + (px || 'live') + ' · distance to ATH, Fear & Greed, unlocks and whales. Sources: CoinGecko, alternative.me.' }];
       case 'pay': return [
         { who: 'Leo', c: 'msg--u1', text: es ? 'quiero entrar al canal VIP' : 'I want to join the VIP channel' }, { typing: 600 },
-        { who: 'bot', text: es ? '⭐ Pago confirmado. Te habilité el acceso al canal VIP (demo).' : '⭐ Payment confirmed. VIP channel access granted (demo).', btns: es ? ['Entrar al VIP'] : ['Open VIP'] }];
+        { who: 'bot', text: es ? 'Pago confirmado. Te habilité el acceso al canal VIP (demo).' : 'Payment confirmed. VIP channel access granted (demo).', btns: es ? ['Entrar al VIP'] : ['Open VIP'] }];
       case 'kb': return [
         { who: 'Marta', c: 'msg--u1', text: es ? '¿Cuál es la política de devoluciones?' : 'What is the return policy?' }, { typing: 800 },
-        { who: 'bot', text: es ? 'Tienes 30 días para devolver el producto sin uso, con el comprobante. 📄 Fuente: politicas.pdf, sección 4.' : 'You have 30 days to return an unused product with the receipt. 📄 Source: policies.pdf, section 4.' }];
+        { who: 'bot', text: es ? 'Tienes 30 días para devolver el producto sin uso, con el comprobante. Fuente: politicas.pdf, sección 4.' : 'You have 30 days to return an unused product with the receipt. Source: policies.pdf, section 4.' }];
       case 'langs': return [
         { who: 'João', c: 'msg--u2', text: 'Qual é a política de trocas?' }, { typing: 700 },
-        { who: 'bot', text: 'Você tem 30 dias para trocar o produto sem uso, com o comprovante. 📄 Fonte: politicas.pdf' }];
+        { who: 'bot', text: 'Você tem 30 dias para trocar o produto sem uso, com o comprovante. Fonte: politicas.pdf' }];
       case 'guard': return [
         { who: 'Marta', c: 'msg--u1', text: es ? 'Me escribió un "admin" por privado pidiendo mi clave, ¿es real?' : 'An "admin" DM\u2019d me asking for my key, is it real?' }, { typing: 700 },
-        { who: 'bot', warn: true, text: es ? '🛡 No. Nadie del equipo te va a pedir claves, seed phrase ni fondos. Bloquéalo y repórtalo.' : '🛡 No. Nobody on the team will ever ask for keys, a seed phrase or funds. Block and report them.' }];
+        { who: 'bot', warn: true, text: es ? 'No. Nadie del equipo te va a pedir claves, seed phrase ni fondos. Bloquéalo y repórtalo.' : 'No. Nobody on the team will ever ask for keys, a seed phrase or funds. Block and report them.' }];
       case 'handoff': return [
         { who: 'Marta', c: 'msg--u1', text: es ? 'Quiero hablar con una persona' : 'I want to talk to a person' }, { typing: 600 },
-        { who: 'bot', text: es ? '🙋 Hecho: le pasé tu consulta al equipo con todo el contexto. Te responderán por aquí.' : '🙋 Done: I passed your question to the team with all the context. They\u2019ll reply here.' }];
-      case 'models': return [{ card: { ico: '🧭', h: 'Model Compass', rows: es ? ['Caso: soporte en español · presupuesto bajo', '→ recomendado: modelo rápido y barato para el 80% de las consultas', '→ modelo grande solo para las difíciles'] : ['Case: Spanish support · low budget', '→ recommended: fast, cheap model for 80% of requests', '→ large model only for the hard ones'] } }];
+        { who: 'bot', text: es ? 'Hecho: le pasé tu consulta al equipo con todo el contexto. Te responderán por aquí.' : 'Done: I passed your question to the team with all the context. They\u2019ll reply here.' }];
+      case 'models': return [{ card: { h: 'Model Compass', rows: es ? ['Caso: soporte en español · presupuesto bajo', '→ recomendado: modelo rápido y barato para el 80% de las consultas', '→ modelo grande solo para las difíciles'] : ['Case: Spanish support · low budget', '→ recommended: fast, cheap model for 80% of requests', '→ large model only for the hard ones'] } }];
       case 'mem': return [
         { who: 'Marta', c: 'msg--u1', text: es ? 'Hola de nuevo' : 'Hi again' }, { typing: 700 },
-        { who: 'bot', text: es ? '¡Hola Marta! La última vez me consultaste por un cambio de talla. ¿Seguimos con eso? 🧠' : 'Hi Marta! Last time you asked about a size exchange. Shall we continue? 🧠' }];
+        { who: 'bot', text: es ? '¡Hola Marta! La última vez me consultaste por un cambio de talla. ¿Seguimos con eso? ' : 'Hi Marta! Last time you asked about a size exchange. Shall we continue? ' }];
       case 'multi': return [
         { sys: es ? '⇄ Misma conversación desde Telegram, Discord y la web' : '⇄ Same conversation from Telegram, Discord and the web' }, { typing: 500 },
         { who: 'bot', text: es ? 'Vi que empezaste por la web: sigo aquí con tu consulta, sin repetir nada.' : 'You started on the web: I continue here with your question, no need to repeat.' }];
       case 'inner': return [
         { who: es ? 'Equipo' : 'Team', c: 'msg--u2', text: es ? 'Resúmeme este contrato en 5 puntos' : 'Summarize this contract in 5 points' }, { typing: 800 },
-        { who: 'bot', text: es ? '⚖ Mandé la consulta al modelo más barato que la resuelve bien. Aquí van los 5 puntos…' : '⚖ I sent this to the cheapest model that handles it well. Here are the 5 points…' }];
-      case 'gmail': return [{ card: { ico: '✉', h: 'Gmail', rows: es ? ['Nuevo mail: "Quiero un presupuesto"', '→ clasificado con IA: Ventas ✓', '→ derivado a ventas@ y respondido con plantilla'] : ['New email: "I want a quote"', '→ sorted by AI: Sales ✓', '→ routed to sales@ and answered with a template'] } }];
-      case 'sheets': return [{ card: { ico: '▦', h: 'Google Sheets', k: 'scard--sheet', rows: es ? ['+ fila: Cliente A · Pedido web · Nuevo', '+ fila: Cliente B · Formulario · En curso', '+ fila: Cliente C · Mail · Respondido'] : ['+ row: Client A · Web order · New', '+ row: Client B · Form · In progress', '+ row: Client C · Email · Answered'] } }];
-      case 'forms': return [{ card: { ico: '☑', h: es ? 'Formulario nuevo' : 'New form', k: 'scard--sheet', rows: es ? ['Cliente D · "Necesito 20 unidades"', '→ clasificado con IA: Pedido mayorista ✓', '→ guardado en la planilla / CRM'] : ['Client D · "I need 20 units"', '→ sorted by AI: Wholesale order ✓', '→ saved to the sheet / CRM'] } }];
-      case 'notify': return [{ card: { ico: '🔔', h: es ? 'Aviso enviado' : 'Alert sent', k: 'scard--alert', rows: es ? ['Mail urgente de Cliente A sin responder hace 2 h', '→ aviso por Telegram al responsable'] : ['Urgent email from Client A unanswered for 2 h', '→ Telegram alert to the person in charge'] } }];
-      case 'reports': return [{ card: { ico: '▤', h: es ? 'Reporte semanal' : 'Weekly report', bar: true, rows: es ? ['Generando el resumen de la semana…', '✓ Enviado por mail los lunes a las 9:00'] : ['Building the weekly summary…', '✓ Emailed every Monday at 9:00'] } }];
-      case 'prices': return [{ card: { ico: '▲', h: es ? 'Mercado' : 'Market', tiles: [['BTC', livePx('bitcoin') || (es ? 'en vivo' : 'live')], ['ETH', livePx('ethereum') || (es ? 'en vivo' : 'live')], ['SOL', livePx('solana') || (es ? 'en vivo' : 'live')]], rows: [es ? 'Fuente: CoinGecko · API REST propia' : 'Source: CoinGecko · your own REST API'] } }];
-      case 'api': return [{ card: { ico: '⌁', h: 'API REST', rows: ['GET /v1/prices?asset=BTC', '200 OK · { "price": ' + (px ? '"' + px + '"' : '…') + ', "source": "CoinGecko" }'] } }];
-      case 'wallets': return [{ card: { ico: '◈', h: es ? 'Wallets' : 'Wallets', rows: es ? ['0x7a3…f19 · vigilada', '→ movimiento detectado: salida a un exchange'] : ['0x7a3…f19 · watched', '→ movement detected: transfer to an exchange'] } }];
-      case 'alerts': return [{ card: { ico: '🔔', h: es ? 'Alerta enviada a Telegram' : 'Alert sent to Telegram', k: 'scard--alert', rows: [es ? 'BTC cruzó el nivel que configuraste' + (px ? ' · ' + px : '') : 'BTC crossed the level you set' + (px ? ' · ' + px : '')] } }];
-      case 'signals': return [{ card: { ico: '∿', h: es ? 'Señal (en desarrollo)' : 'Signal (in development)', k: 'scard--dev', rows: es ? ['Paper trading: entrada, stop y take profit', 'con la justificación de la IA. La ejecución la decides tú.'] : ['Paper trading: entry, stop and take profit', 'with the AI reasoning. You decide on execution.'] } }];
+        { who: 'bot', text: es ? 'Mandé la consulta al modelo más barato que la resuelve bien. Aquí van los 5 puntos…' : 'I sent this to the cheapest model that handles it well. Here are the 5 points…' }];
+      case 'gmail': return [{ card: { h: 'Gmail', rows: es ? ['Nuevo mail: "Quiero un presupuesto"', '→ clasificado con IA: Ventas ✓', '→ derivado a ventas@ y respondido con plantilla'] : ['New email: "I want a quote"', '→ sorted by AI: Sales ✓', '→ routed to sales@ and answered with a template'] } }];
+      case 'sheets': return [{ card: { h: 'Google Sheets', k: 'scard--sheet', rows: es ? ['+ fila: Cliente A · Pedido web · Nuevo', '+ fila: Cliente B · Formulario · En curso', '+ fila: Cliente C · Mail · Respondido'] : ['+ row: Client A · Web order · New', '+ row: Client B · Form · In progress', '+ row: Client C · Email · Answered'] } }];
+      case 'forms': return [{ card: { h: es ? 'Formulario nuevo' : 'New form', k: 'scard--sheet', rows: es ? ['Cliente D · "Necesito 20 unidades"', '→ clasificado con IA: Pedido mayorista ✓', '→ guardado en la planilla / CRM'] : ['Client D · "I need 20 units"', '→ sorted by AI: Wholesale order ✓', '→ saved to the sheet / CRM'] } }];
+      case 'notify': return [{ card: { h: es ? 'Aviso enviado' : 'Alert sent', k: 'scard--alert', rows: es ? ['Mail urgente de Cliente A sin responder hace 2 h', '→ aviso por Telegram al responsable'] : ['Urgent email from Client A unanswered for 2 h', '→ Telegram alert to the person in charge'] } }];
+      case 'reports': return [{ card: { h: es ? 'Reporte semanal' : 'Weekly report', bar: true, rows: es ? ['Generando el resumen de la semana…', '✓ Enviado por mail los lunes a las 9:00'] : ['Building the weekly summary…', '✓ Emailed every Monday at 9:00'] } }];
+      case 'prices': return [{ card: { h: es ? 'Mercado' : 'Market', tiles: [['BTC', livePx('bitcoin') || (es ? 'en vivo' : 'live')], ['ETH', livePx('ethereum') || (es ? 'en vivo' : 'live')], ['SOL', livePx('solana') || (es ? 'en vivo' : 'live')]], rows: [es ? 'Fuente: CoinGecko · API REST propia' : 'Source: CoinGecko · your own REST API'] } }];
+      case 'api': return [{ card: { h: 'API REST', rows: ['GET /v1/prices?asset=BTC', '200 OK · { "price": ' + (px ? '"' + px + '"' : '…') + ', "source": "CoinGecko" }'] } }];
+      case 'wallets': return [{ card: { h: es ? 'Wallets' : 'Wallets', rows: es ? ['0x7a3…f19 · vigilada', '→ movimiento detectado: salida a un exchange'] : ['0x7a3…f19 · watched', '→ movement detected: transfer to an exchange'] } }];
+      case 'alerts': return [{ card: { h: es ? 'Alerta enviada a Telegram' : 'Alert sent to Telegram', k: 'scard--alert', rows: [es ? 'BTC cruzó el nivel que configuraste' + (px ? ' · ' + px : '') : 'BTC crossed the level you set' + (px ? ' · ' + px : '')] } }];
+      case 'signals': return [{ card: { h: es ? 'Señal (en desarrollo)' : 'Signal (in development)', k: 'scard--dev', rows: es ? ['Paper trading: entrada, stop y take profit', 'con la justificación de la IA. La ejecución la decides tú.'] : ['Paper trading: entry, stop and take profit', 'with the AI reasoning. You decide on execution.'] } }];
     }
     return [];
   }
   function deleteSpam(id, instant) {
     var spam = list.querySelector('.msg--spam[data-mod="' + id + '"]');
     if (!spam) return;
-    function swap() { spam.className = 'msg msg--deleted'; spam.innerHTML = ''; spam.appendChild(el('p', null, '🗑 ' + T[L()].deleted)); }
+    function swap() { spam.className = 'msg msg--deleted'; spam.innerHTML = ''; spam.appendChild(el('p', null, T[L()].deleted)); }
     if (instant) { swap(); return; }
     spam.classList.add('is-deleting');
     later(id, swap, 550);
@@ -729,7 +727,7 @@
     if (q.incl.length) right.appendChild(el('p', 'bld__save is-on', '✓ ' + q.incl.map(function (m) { return tx(m.n); }).join(', ') + ' — ' + t.inclFree));
     if (q.autos > 1) right.appendChild(el('p', 'arm__days', q.autos <= 3 ? (L() === 'es' ? 'P6: ' + q.autos + ' tareas en un solo paquete' : 'P6: ' + q.autos + ' tasks in one package') : t.autoMore));
     right.appendChild(el('p', 'arm__days', t.time + ': ' + daysText(q)));
-    right.appendChild(el('p', 'arm__adv', '💳 ' + t.adv));
+    right.appendChild(el('p', 'arm__adv', t.adv));
     right.appendChild(el('p', 'bld__hint', t.note));
     var a = el('a', 'btn btn--primary arm__order', t.order); a.href = '#contact'; a.id = 'armOrder';
     a.addEventListener('click', order);

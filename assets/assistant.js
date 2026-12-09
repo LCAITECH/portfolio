@@ -13,7 +13,7 @@
     es: {
       fab: 'Asistente IA', open: 'Abrir el asistente virtual', close: 'Cerrar el asistente', reset: 'Nueva conversación',
       title: 'Asistente de Leandro', sub: 'IA · servicios, proyectos y contacto', subOff: 'Sin conexión · aquí tienes sus contactos',
-      welcome: '¡Hola! 👋 Soy el asistente virtual de Leandro (LCA ITECH). Te cuento sobre sus servicios, proyectos y experiencia, o cómo contratarlo. ¿En qué te ayudo?',
+      welcome: '¡Hola! Soy el asistente virtual de Leandro (LCA ITECH). Te cuento sobre sus servicios, proyectos y experiencia, o cómo contratarlo. ¿En qué te ayudo?',
       chips: ['¿Qué servicios ofrece Leandro?', '¿Cuánto cuesta un bot de Telegram para mi comunidad?', '¿Qué es ATH Intelligence?', '¿Cómo funciona el armador de proyectos?', '¿Cómo lo contrato?'],
       placeholder: 'Escribe tu pregunta…', label: 'Tu mensaje', send: 'Enviar', typing: 'El asistente está escribiendo…',
       disclaimer: 'IA: puede errar y no es asesoramiento financiero. Tus mensajes se envían a un servidor y a un proveedor de IA.',
@@ -27,7 +27,7 @@
     en: {
       fab: 'AI assistant', open: 'Open the virtual assistant', close: 'Close the assistant', reset: 'New conversation',
       title: "Leandro's assistant", sub: 'AI · services, projects and contact', subOff: 'Offline · here are his contacts',
-      welcome: "Hi! 👋 I'm Leandro's virtual assistant (LCA ITECH). Ask me about his services, projects and experience, or how to hire him.",
+      welcome: "Hi! I'm Leandro's virtual assistant (LCA ITECH). Ask me about his services, projects and experience, or how to hire him.",
       chips: ['What services does Leandro offer?', 'How much is a Telegram bot for my community?', 'What is ATH Intelligence?', 'How does the project builder work?', 'How do I hire him?'],
       placeholder: 'Type your question…', label: 'Your message', send: 'Send', typing: 'The assistant is typing…',
       disclaimer: 'AI: it can be wrong and is not financial advice. Your messages are sent to a server and an AI provider.',

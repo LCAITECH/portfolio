@@ -48,7 +48,7 @@
   var needle = $('.live__needle');
   function setNeedle(v) { if (needle) needle.setAttribute('transform', 'rotate(' + (Math.max(-2, Math.min(102, v)) * 1.8 - 90).toFixed(2) + ' 60 62)'); }
   function zoneColor(v) {
-    var stops = [[0, [239, 68, 68]], [28, [249, 115, 22]], [50, [251, 191, 36]], [72, [163, 230, 53]], [100, [52, 211, 153]]];
+    var stops = [[0, [251, 138, 138]], [28, [251, 146, 60]], [50, [251, 191, 36]], [72, [163, 230, 53]], [100, [52, 211, 153]]];
     for (var i = 1; i < stops.length; i++) if (v <= stops[i][0]) {
       var a = stops[i - 1], b = stops[i], k = (v - a[0]) / (b[0] - a[0]);
       return 'rgb(' + a[1].map(function (c, j) { return Math.round(c + (b[1][j] - c) * k); }).join(',') + ')';
@@ -125,17 +125,17 @@
     c.forEach(function (x) {
       coin(x);
       var ath = x.ath_change_percentage || 0, s = x.symbol.toUpperCase();
-      msgs.push('📉 ' + bi('<b>' + s + '</b> is ' + Math.abs(ath).toFixed(1) + '% below ATH (' + usd(x.ath) + ')', '<b>' + s + '</b> está ' + Math.abs(ath).toFixed(1) + '% debajo del ATH (' + usd(x.ath) + ')'));
+      msgs.push(bi('<b>' + s + '</b> is ' + Math.abs(ath).toFixed(1) + '% below ATH (' + usd(x.ath) + ')', '<b>' + s + '</b> está ' + Math.abs(ath).toFixed(1) + '% debajo del ATH (' + usd(x.ath) + ')'));
     });
     if (c.length) {
       var m = c.slice().sort(function (a, b) { return Math.abs(b.price_change_percentage_24h) - Math.abs(a.price_change_percentage_24h); })[0];
       var mc = m.price_change_percentage_24h || 0;
-      msgs.unshift((mc >= 0 ? '🚀 ' : '⚠️ ') + bi('Top 24h mover: <b>' + m.symbol.toUpperCase() + '</b> ' + pct(mc) + ' at ' + usd(m.current_price), 'Mayor movimiento 24h: <b>' + m.symbol.toUpperCase() + '</b> ' + pct(mc) + ' a ' + usd(m.current_price)));
+      msgs.unshift(bi('Top 24h mover: <b>' + m.symbol.toUpperCase() + '</b> ' + pct(mc) + ' at ' + usd(m.current_price), 'Mayor movimiento 24h: <b>' + m.symbol.toUpperCase() + '</b> ' + pct(mc) + ' a ' + usd(m.current_price)));
     }
     if (f) {
       var v = Math.max(0, Math.min(100, +f.value || 0)), cl = esc(f.value_classification);
       gauge(v, cl);
-      msgs.push('🧭 ' + bi('Fear &amp; Greed: <b>' + v + '</b> · ' + cl, 'Fear &amp; Greed: <b>' + v + '</b> · ' + (FGES[cl] || cl)));
+      msgs.push(bi('Fear &amp; Greed: <b>' + v + '</b> · ' + cl, 'Fear &amp; Greed: <b>' + v + '</b> · ' + (FGES[cl] || cl)));
     }
     feed(msgs, hm, fedAt !== data.t);
     fedAt = data.t;
