@@ -44,7 +44,7 @@ html[data-lang="en"] [lang="es"],html[data-lang="es"] [lang="en"]{display:none!i
 .nav__cta:hover{border-color:var(--acc)}
 .nav__tools{display:flex;align-items:center;gap:10px}
 .lang{display:inline-block;text-decoration:none;font:600 .8rem var(--mono);background:var(--card);color:var(--dim);border:1px solid var(--line2);border-radius:var(--r-sm);padding:7px 12px;cursor:pointer}
-.lang__sep{margin:0 4px;opacity:.5}
+.lang__sep{margin:0 4px}
 html[data-lang="en"] .lang__opt[data-opt="en"],html[data-lang="es"] .lang__opt[data-opt="es"]{color:var(--acc)}
 .burger{display:none;width:40px;height:40px;border-radius:var(--r-sm);background:var(--card);border:1px solid var(--line2);cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px}
 .burger span{width:18px;height:2px;background:var(--txt);border-radius:2px;transition:.25s}
@@ -447,6 +447,7 @@ html.deck #live .section__head{margin-bottom:18px}
 .cf input[type=text],.cf input[type=email],.cf select,.cf textarea{width:100%;font:inherit;font-size:.9rem;color:var(--txt);background:rgba(255,255,255,.04);border:1px solid var(--line2);border-radius:var(--r-sm);padding:8px 10px}
 .cf select option{background:#0b1020;color:#e5e7eb}
 .cf textarea{resize:vertical;min-height:64px}
+.cf input::placeholder,.cf textarea::placeholder{color:var(--dim);opacity:1}
 .cf input:focus,.cf select:focus,.cf textarea:focus{outline:2px solid var(--acc);outline-offset:1px;border-color:transparent}
 .cf [aria-invalid=true]{border-color:#f87171}
 .cf__err{color:#fca5a5;font-size:.75rem;min-height:0}
