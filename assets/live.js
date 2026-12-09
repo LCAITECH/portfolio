@@ -48,7 +48,7 @@
   var needle = $('.live__needle');
   function setNeedle(v) { if (needle) needle.setAttribute('transform', 'rotate(' + (Math.max(-2, Math.min(102, v)) * 1.8 - 90).toFixed(2) + ' 60 62)'); }
   function zoneColor(v) {
-    var stops = [[0, [239, 68, 68]], [28, [249, 115, 22]], [50, [251, 191, 36]], [72, [163, 230, 53]], [100, [52, 211, 153]]];
+    var stops = [[0, [251, 138, 138]], [28, [251, 146, 60]], [50, [251, 191, 36]], [72, [163, 230, 53]], [100, [52, 211, 153]]];
     for (var i = 1; i < stops.length; i++) if (v <= stops[i][0]) {
       var a = stops[i - 1], b = stops[i], k = (v - a[0]) / (b[0] - a[0]);
       return 'rgb(' + a[1].map(function (c, j) { return Math.round(c + (b[1][j] - c) * k); }).join(',') + ')';
