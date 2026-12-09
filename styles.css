@@ -14,8 +14,6 @@ html{scroll-behavior:smooth;scroll-padding-top:76px}
 body{font-family:var(--sans);background:var(--bg);color:var(--txt);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
   background:
-    radial-gradient(900px 500px at 85% -10%,rgba(34,211,238,.16),transparent 60%),
-    radial-gradient(800px 500px at -10% 20%,rgba(34,211,238,.12),transparent 60%),
     linear-gradient(var(--line) 1px,transparent 1px) 0 0/48px 48px,
     linear-gradient(90deg,var(--line) 1px,transparent 1px) 0 0/48px 48px;
   mask-image:linear-gradient(to bottom,#000 0%,rgba(0,0,0,.35) 40%,rgba(0,0,0,.15) 100%)}
@@ -271,7 +269,7 @@ a.shot:hover{border-color:var(--acc)}
 
 /* Luces sobre el diseño existente. No cambian grilla, tipo ni color. */
 .fx-glow{position:fixed;inset:0;z-index:-1;pointer-events:none;
-  background:radial-gradient(460px 460px at var(--mx,50%) var(--my,20%),rgba(34,211,238,.32),transparent 60%)}
+  background:none}
 .fx-bar{position:fixed;top:0;left:0;height:3px;width:0;z-index:80;pointer-events:none;
   background:var(--acc)}
 .nav{box-shadow:0 1px 2px rgba(0,0,0,.3)}
