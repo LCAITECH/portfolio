@@ -22,10 +22,10 @@
 .asst-head img{width:36px;height:36px;border-radius:10px;flex:none}
 .asst-head__txt{flex:1;min-width:0}
 .asst-title{margin:0;font-size:.98rem;font-weight:700;line-height:1.2}
-.asst-sub{margin:2px 0 0;font-size:.76rem;color:var(--mut,#94a3b8);display:flex;align-items:center;gap:6px}
+.asst-sub{margin:2px 0 0;font-size:.76rem;color:var(--mut,#d4dbe3);display:flex;align-items:center;gap:6px}
 .asst-sub i{width:7px;height:7px;border-radius:50%;background:var(--ok,#34d399);display:inline-block}
 .asst.is-offline .asst-sub i{background:var(--warn,#fbbf24);}
-.asst-icon{width:34px;height:34px;display:inline-grid;place-items:center;border-radius:10px;border:1px solid transparent;background:transparent;color:var(--mut,#94a3b8);cursor:pointer}
+.asst-icon{width:34px;height:34px;display:inline-grid;place-items:center;border-radius:10px;border:1px solid transparent;background:transparent;color:var(--mut,#d4dbe3);cursor:pointer}
 .asst-icon:hover{color:var(--txt,#e6edf6);border-color:var(--line2,rgba(148,163,184,.24));background:rgba(148,163,184,.08)}
 .asst-icon svg{width:18px;height:18px}
 
@@ -49,19 +49,19 @@
 .asst-chip:hover{border-color:var(--acc,#22d3ee);background:rgba(34,211,238,.12)}
 
 .asst-typing{align-self:flex-start;display:inline-flex;gap:5px;padding:12px 14px;border-radius:14px;background:rgba(148,163,184,.08);border:1px solid var(--line,rgba(148,163,184,.14))}
-.asst-typing span{width:7px;height:7px;border-radius:50%;background:var(--mut,#94a3b8);animation:asstDot 1.2s infinite ease-in-out}
+.asst-typing span{width:7px;height:7px;border-radius:50%;background:var(--mut,#d4dbe3);animation:asstDot 1.2s infinite ease-in-out}
 .asst-typing span:nth-child(2){animation-delay:.15s}.asst-typing span:nth-child(3){animation-delay:.3s}
 
 /* Formulario */
 .asst-form{display:flex;align-items:flex-end;gap:8px;padding:10px 12px 6px;border-top:1px solid var(--line,rgba(148,163,184,.14));background:rgba(7,10,16,.5)}
 .asst-input{flex:1;resize:none;min-height:42px;max-height:120px;padding:10px 12px;border-radius:12px;border:1px solid var(--line2,rgba(148,163,184,.24));
   background:rgba(15,22,33,.85);color:var(--txt,#e6edf6);font:400 .93rem/1.4 var(--sans,system-ui)}
-.asst-input::placeholder{color:var(--dim,#64748b)}
+.asst-input::placeholder{color:var(--dim,#aeb9c7)}
 .asst-input:focus{border-color:var(--acc,#22d3ee);outline:none;box-shadow:0 0 0 3px rgba(34,211,238,.15)}
 .asst-send{width:42px;height:42px;flex:none;display:grid;place-items:center;border:0;border-radius:12px;cursor:pointer;background:var(--grad,#22d3ee);color:#05070b}
 .asst-send:disabled{opacity:.45;cursor:not-allowed}
 .asst-send svg{width:18px;height:18px}
-.asst-foot{display:flex;justify-content:space-between;gap:8px;padding:0 14px 10px;background:rgba(7,10,16,.5);font-size:.7rem;color:var(--dim,#64748b)}
+.asst-foot{display:flex;justify-content:space-between;gap:8px;padding:0 14px 10px;background:rgba(7,10,16,.5);font-size:.7rem;color:var(--dim,#aeb9c7)}
 .asst-count.is-near{color:var(--warn,#fbbf24)}
 .asst-sr{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 
@@ -88,4 +88,4 @@ html.asst-lock,html.asst-lock body{overflow:hidden!important}
 }
 @media print{.asst{display:none!important}}
 .asst-typing{flex-wrap:wrap;align-items:center}
-.asst-slow{flex-basis:100%;margin-top:6px;font-size:.78rem;font-style:normal;color:var(--mut,#94a3b8)}
+.asst-slow{flex-basis:100%;margin-top:6px;font-size:.78rem;font-style:normal;color:var(--mut,#d4dbe3)}
