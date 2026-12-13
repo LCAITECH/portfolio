@@ -57,8 +57,9 @@
   var items = document.querySelectorAll('.reveal');
   if ('IntersectionObserver' in window) {
     var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
-    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+      // 12% a la vista, o 100 px en bloques altos (el contacto en celular) para que no quede un hueco vacío
+      entries.forEach(function (en) { if (en.isIntersecting && (en.intersectionRatio >= 0.12 || en.intersectionRect.height >= 100)) { en.target.classList.add('in'); io.unobserve(en.target); } });
+    }, { threshold: [0, .01, .02, .03, .04, .05, .06, .07, .08, .09, .1, .11, .12], rootMargin: '0px 0px -40px 0px' });
     items.forEach(function (el) { io.observe(el); });
   } else {
     items.forEach(function (el) { el.classList.add('in'); });

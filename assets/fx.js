@@ -14,7 +14,7 @@
 
   // ---- Glow que sigue al mouse + tilt sutil (solo mouse, sin reduced-motion)
   if (FINE && !RM) {
-    document.querySelectorAll('.svc, .card').forEach(function (el) {
+    document.querySelectorAll('.card').forEach(function (el) {
       el.classList.add('fx-tilt');
       el.addEventListener('pointermove', function (e) {
         var r = el.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
