@@ -303,7 +303,7 @@ a.shot:hover{border-color:var(--acc)}
 
 
 /* Deck: una sección por pantalla. El diseño de cada bloque no cambia. */
-html.deck, html.deck body { height: 100%; overflow: hidden; }
+html.deck, html.deck body { height: 100%; overflow: hidden; overflow: clip; }
 html.deck body { display: flex; flex-direction: column; height: 100svh; }
 html.deck .nav { position: relative; top: auto; flex: none; }
 html.deck main { flex: 1; min-height: 0; position: relative; }

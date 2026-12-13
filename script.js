@@ -180,6 +180,7 @@
       root.classList.add('deck');
       deck = true;
       window.scrollTo(0, 0);
+      document.body.scrollTop = 0;
       show(start < 0 ? 0 : start);
     } else {
       var keep = idx;
@@ -315,6 +316,7 @@
   if (!deck) progress();
   if (deckMQ.addEventListener) deckMQ.addEventListener('change', apply);
   else if (deckMQ.addListener) deckMQ.addListener(apply);
+  window.addEventListener('load', function () { if (deck) { document.body.scrollTop = 0; document.documentElement.scrollTop = 0; } });
 })();
 
 // Clientes: los loops de producto se cargan y reproducen solo cuando están a la vista.
