@@ -15,10 +15,12 @@ const SITE = 'https://portfolio.lcaitech.com';
 
 // Textos del <head> en español
 export const ES = {
-  title: 'Automatizaciones con IA, bots de Telegram y Twitch, APIs · Leandro Buchter (LCA ITECH)',
-  desc: 'Automatizaciones con IA, bots de Telegram, Discord y Twitch, agentes de IA y APIs a medida para negocios, streamers y proyectos cripto. Precio cerrado, para clientes de cualquier país, en español e inglés.',
-  short: 'Automatizaciones con IA, bots de Telegram y Twitch, agentes de IA y APIs a medida, de punta a punta. Clientes de cualquier país · Español / English.',
+  title: 'Leandro Buchter | LCA ITECH',
+  desc: 'Leandro Buchter (LCA ITECH), builder de IA y automatización en Buenos Aires: agentes de IA, automatización de procesos, infraestructura cloud y datos blockchain/fintech. Proyectos hechos y en desarrollo, trayectoria, stack y certificaciones.',
+  short: 'Builder de IA y automatización en Buenos Aires: proyectos hechos y en desarrollo, trayectoria, stack y certificaciones · Español / English.',
 };
+// CV: en /es/ los botones bajan el CV en español
+export const CV = { en: 'assets/Leandro_Buchter_CV_EN.pdf', es: 'assets/Leandro_Buchter_CV_ES.pdf' };
 // aria-label y otros textos sueltos que no van en spans
 const ARIA = { Main: 'Principal', Menu: 'Menú', 'Demo alert feed': 'Feed de alertas de demo' };
 // alt/title de imágenes (texto exacto de index.html → español)
@@ -98,6 +100,10 @@ export function buildEs(src) {
   // Selector de idioma: en /es/ lleva a la versión en inglés
   h = replaceOnce(h, '<a class="lang" id="langToggle" href="/es/" hreflang="es" aria-label="Ver en español / Switch to Spanish">',
     '<a class="lang" id="langToggle" href="/" hreflang="en" aria-label="Switch to English / Ver en inglés">', 'el selector de idioma');
+
+  // CV en español
+  if (!h.includes(`href="${CV.en}"`)) throw new Error('build-es: no encontré el link al CV en inglés');
+  h = h.split(`href="${CV.en}"`).join(`href="${CV.es}"`);
 
   // Cuerpo: sin textos en inglés
   h = stripLang(h, 'en');
