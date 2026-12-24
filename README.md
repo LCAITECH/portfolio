@@ -4,7 +4,7 @@ Personal portfolio of Leandro Buchter (LCA ITECH), AI and automation builder: wh
 
 **Live site:** https://portfolio.lcaitech.com
 
-Projects featured: [ATH Intelligence](https://athintelligence.pro), the [rent adjustments demo](https://demo-alquileres.lcaitech.com), LCA Leads (internal CRM; screenshots with fictitious data, privacy policy at `/privacidad.html`) and [Model Compass](https://github.com/LCAITECH/model-compass), all under LCA ITECH.
+Projects featured: [ATH Intelligence](https://athintelligence.pro), the [rent adjustments demo](https://demo-alquileres.lcaitech.com), LCA Leads (internal CRM; screenshots with fictitious data, privacy policy at `/privacidad.html`) and [Model Compass](https://github.com/LCAITECH/model-compass), all under LCA ITECH. The Games section (`#games`) shows [Pixel Metro](https://metropixel.lcaitech.com), a pixel-art train game built with AI assistance.
 
 Static site (HTML, CSS and vanilla JS, no build step), hosted on GitHub Pages with a custom domain.
 
@@ -17,6 +17,7 @@ styles.css            site styles
 script.js             language toggle, mobile menu, reveal animations, "one section per screen" mode
 assets/contact.js     contact form (name, email, message) → FormSubmit
 assets/live.js        live demo (#live)
+assets/pixelmetro/    Pixel Metro video (muted loop), its poster and screenshots
 assets/               images, favicons, certificates, social preview (og.jpg)
 robots.txt, sitemap.xml, CNAME, .nojekyll
 .github/              checks (script + workflows)

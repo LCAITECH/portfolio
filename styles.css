@@ -569,6 +569,34 @@ html.deck #live .section__head{margin-bottom:18px}
 .gallery--even .gallery__link img{height:180px}
 @media (max-width:640px){.gallery--even{grid-template-columns:1fr}.gallery--even .gallery__link img{height:auto;aspect-ratio:16/10}}
 
+/* Juegos (#games): video y ficha, mecánicas, capturas y cómo está hecho */
+.game{display:grid;grid-template-columns:1.45fr 1fr;gap:28px;align-items:center}
+.game:hover{transform:none}
+.game__media{margin:0;min-width:0}
+.game__media video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:var(--r-md);border:1px solid var(--line2);background:#000}
+.game__media figcaption{margin-top:6px;font:600 .7rem var(--mono);color:var(--dim)}
+.game__info{min-width:0}
+.game__info>p{color:var(--mut);font-size:.95rem;margin-bottom:10px}
+.game__sub{font-size:1.2rem;margin:30px 0 0}
+.game__metrics{margin-top:14px}
+.game__gallery{grid-template-columns:repeat(4,minmax(0,1fr));padding-top:22px}
+.game__gallery .gallery__link img{height:auto;aspect-ratio:16/9}
+.game__build{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:14px}
+.game__build h4{font:600 .78rem var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--acc);margin-bottom:14px}
+.flow{list-style:none;counter-reset:paso;display:grid;gap:14px}
+.flow li{counter-increment:paso;position:relative;padding-left:40px;font-size:.86rem;line-height:1.45;color:var(--dim)}
+.flow li::before{content:counter(paso);position:absolute;left:0;top:2px;width:26px;height:26px;border-radius:50%;border:1px solid var(--line2);display:grid;place-items:center;font:600 .75rem var(--mono);color:var(--acc)}
+.flow li:not(:last-child)::after{content:"";position:absolute;left:13px;top:31px;bottom:-11px;width:1px;background:var(--line2)}
+.flow b{display:block;font:600 .88rem var(--mono);color:var(--txt)}
+.tree{list-style:none;display:grid;gap:3px;padding:10px 14px;border:1px solid var(--line);border-radius:var(--r-md);background:var(--bg2);font-size:.82rem}
+.tree li{display:grid;grid-template-columns:124px minmax(0,1fr);gap:10px}
+.tree code{font-family:var(--mono);color:var(--txt)}
+.tree li>span{color:var(--dim)}
+.tree__in code{padding-left:14px}
+.game__facts{display:grid;gap:5px;margin-top:14px;padding-left:18px;font-size:.86rem;line-height:1.45;color:var(--mut)}
+@media (max-width:1000px){.game,.game__build{grid-template-columns:1fr}.game__gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:420px){.tree li{grid-template-columns:1fr;gap:0}.tree li>span{padding-bottom:4px}.tree__in>span{padding-left:14px}}
+
 /* Plantillas gratuitas de Grok Bot (#templates). Links en GROK_TEMPLATES (script.js). */
 .tpl h3{font-size:1.12rem;margin-bottom:8px}
 .tpl__actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto!important;padding-top:18px}
