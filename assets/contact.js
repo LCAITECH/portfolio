@@ -5,8 +5,8 @@
   var root = document.documentElement;
   var lang = function () { return root.getAttribute('data-lang') === 'es' ? 'es' : 'en'; };
   var T = {
-    en: { copied: 'Copied', copy: 'Copy', now: 'Now {t} in Buenos Aires', yours: ' · {t} for you', subject: 'Portfolio message', auto: 'Thanks for writing! I got your message and will reply by email, in English or Spanish. — Leandro Buchter · LCA ITECH (Buenos Aires, UTC−3) · https://portfolio.lcaitech.com', req: 'Required.', email: 'Enter a valid email.', need: 'Please write a message.', consent: 'Please accept to continue.', sending: 'Sending…', ok: 'Thanks! Your message was sent. I will reply by email.', err: 'Could not send right now. Please email itech.lca@gmail.com or message t.me/leandroLCA on Telegram.', fix: 'Please check the highlighted fields.' },
-    es: { copied: 'Copiado', copy: 'Copiar', now: 'Ahora son las {t} en Buenos Aires', yours: ' · {t} para ti', subject: 'Mensaje desde el portfolio', auto: '¡Gracias por escribir! Recibí tu mensaje y te respondo por email, en español o en inglés. — Leandro Buchter · LCA ITECH (Buenos Aires, UTC−3) · https://portfolio.lcaitech.com/es/', req: 'Obligatorio.', email: 'Ingresa un email válido.', need: 'Escribe un mensaje.', consent: 'Acepta para continuar.', sending: 'Enviando…', ok: '¡Gracias! Tu mensaje se envió. Te respondo por email.', err: 'No se pudo enviar ahora. Escríbeme a itech.lca@gmail.com o por Telegram a t.me/leandroLCA.', fix: 'Revisa los campos marcados.' }
+    en: { copied: 'Copied', copy: 'Copy', now: 'Now {t} in Buenos Aires', yours: ' · {t} for you', subject: 'Portfolio message', juego: 'Hi, I am interested in a custom game like Pixel Metro. ', auto: 'Thanks for writing! I got your message and will reply by email, in English or Spanish. — Leandro Buchter · LCA ITECH (Buenos Aires, UTC−3) · https://portfolio.lcaitech.com', req: 'Required.', email: 'Enter a valid email.', need: 'Please write a message.', consent: 'Please accept to continue.', sending: 'Sending…', ok: 'Thanks! Your message was sent. I will reply by email.', err: 'Could not send right now. Please email itech.lca@gmail.com or message t.me/leandroLCA on Telegram.', fix: 'Please check the highlighted fields.' },
+    es: { copied: 'Copiado', copy: 'Copiar', now: 'Ahora son las {t} en Buenos Aires', yours: ' · {t} para ti', subject: 'Mensaje desde el portfolio', juego: 'Hola, me interesa un juego a medida como Pixel Metro. ', auto: '¡Gracias por escribir! Recibí tu mensaje y te respondo por email, en español o en inglés. — Leandro Buchter · LCA ITECH (Buenos Aires, UTC−3) · https://portfolio.lcaitech.com/es/', req: 'Obligatorio.', email: 'Ingresa un email válido.', need: 'Escribe un mensaje.', consent: 'Acepta para continuar.', sending: 'Enviando…', ok: '¡Gracias! Tu mensaje se envió. Te respondo por email.', err: 'No se pudo enviar ahora. Escríbeme a itech.lca@gmail.com o por Telegram a t.me/leandroLCA.', fix: 'Revisa los campos marcados.' }
   };
   // Reloj de Buenos Aires (y la hora del visitante, solo en pantalla).
   var tz = '';
@@ -26,6 +26,16 @@
   }
   tick();
   setInterval(tick, 30000);
+
+  // CTA de la sección Juegos: llega al formulario con el mensaje ya empezado.
+  var msg = document.getElementById('cfMsg');
+  document.querySelectorAll('a[data-motivo="juego"]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      if (msg && !msg.value.trim()) msg.value = T[lang()].juego;
+      // En scroll normal, directo al formulario (arriba de Contacto está el bloque de software).
+      if (!root.classList.contains('deck')) { e.preventDefault(); (f.closest('.contact__box') || f).scrollIntoView({ block: 'start' }); }
+    });
+  });
 
   // Botón "Copiar" del email
   document.querySelectorAll('.cx__copy').forEach(function (b) {
