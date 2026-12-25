@@ -22,7 +22,10 @@ export const ES = {
 // CV: en /es/ los botones bajan el CV en español
 export const CV = { en: 'assets/Leandro_Buchter_CV_EN.pdf', es: 'assets/Leandro_Buchter_CV_ES.pdf' };
 // aria-label y otros textos sueltos que no van en spans
-const ARIA = { Main: 'Principal', Menu: 'Menú', 'Demo alert feed': 'Feed de alertas de demo' };
+const ARIA = {
+  Main: 'Principal', Menu: 'Menú', 'Demo alert feed': 'Feed de alertas de demo',
+  'Pixel Metro gameplay: trains stopping at stations in Japan, Buenos Aires and Mars, and a long trip past Mount Fuji': 'Juego de Pixel Metro: trenes parando en estaciones de Japón, Buenos Aires y Marte, y un viaje largo frente al monte Fuji',
+};
 // alt/title de imágenes (texto exacto de index.html → español)
 const ALT = {
   'ATH Intelligence home page: Data. Intelligence. Recovery. with the live recovery tape': 'Portada de ATH Intelligence: Data. Intelligence. Recovery., con el ranking de recuperación en vivo',
@@ -33,6 +36,10 @@ const ALT = {
   'LCA Leads Today view: AI suggestions for leads who replied, with Apply and Dismiss buttons': 'Vista Hoy de LCA Leads: sugerencias de la IA para leads que respondieron, con los botones Aplicar y Descartar',
   'LCA Leads kanban: leads waiting for a reply and leads in conversation, with follow-up, last message and AI chips': 'Kanban de LCA Leads: leads que esperan respuesta y leads en conversación, con seguimiento, último mensaje y sugerencias de la IA',
   'LCA Leads flow view: Gmail, WhatsApp and the page feed the CRM, which triggers the AI and the Telegram bot': 'Vista de flujo de LCA Leads: Gmail, WhatsApp y la página alimentan el CRM, que activa la IA y el bot de Telegram',
+  'Pixel Metro city menu: eight cities, with Japan and its punctuality rule selected': 'Menú de ciudades de Pixel Metro: ocho ciudades, con Japón y su regla de puntualidad elegidos',
+  'Pixel Metro long trip: control calls on the radio about a forgotten umbrella and offers three answers': 'Viaje largo en Pixel Metro: la central llama por radio por un paraguas olvidado y ofrece tres respuestas',
+  'Pixel Metro album: the gold card of the man carrying a fridge': 'Álbum de Pixel Metro: la figurita dorada del de la heladera',
+  'Pixel Metro workshop: a train preview and the models to choose from': 'Taller de Pixel Metro: vista previa del tren y los modelos para elegir',
 };
 
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
